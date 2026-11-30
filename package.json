@@ -1,0 +1,15 @@
+{
+  "name": "vice-unity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unity build & test companion module for Vice Terminal.",
+  "license": "MIT",
+  "author": "OxygenButBeta",
+  "main": "backend.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

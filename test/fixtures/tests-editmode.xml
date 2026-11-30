@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Failed(Child)" total="3" passed="1" failed="1" inconclusive="0" skipped="1" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0,0420224">
+  <test-suite type="TestSuite" id="1000" name="Scratch Game" fullname="Scratch Game" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.042022" total="3" passed="1" failed="1" inconclusive="0" skipped="1" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1005" name="Scratch.Tests.dll" fullname="C:/Projects/unity-test-proj/Library/ScriptAssemblies/Scratch.Tests.dll" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.032539" total="3" passed="1" failed="1" inconclusive="0" skipped="1" asserts="0">
+      <properties>
+        <property name="_PID" value="25392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1001" name="CalcTests" fullname="CalcTests" classname="CalcTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.031376" total="3" passed="1" failed="1" inconclusive="0" skipped="1" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1002" name="AddsNumbers" fullname="CalcTests.AddsNumbers" methodname="AddsNumbers" classname="CalcTests" runstate="Runnable" seed="602571037" result="Passed" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.013967" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="DeliberatelyFails" fullname="CalcTests.DeliberatelyFails" methodname="DeliberatelyFails" classname="CalcTests" runstate="Runnable" seed="628525294" result="Failed" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.005997" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  two plus two
+  Expected: 5
+  But was:  4
+]]></message>
+            <stack-trace><![CDATA[at CalcTests.DeliberatelyFails () [0x00000] in C:\Projects\unity-test-proj\Assets\Tests\Editor\CalcTests.cs:4
+]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1004" name="Skipped" fullname="CalcTests.Skipped" methodname="Skipped" classname="CalcTests" runstate="Ignored" seed="883931805" result="Skipped" label="Ignored" start-time="2026-11-30 15:04:43Z" end-time="2026-11-30 15:04:43Z" duration="0.000091" asserts="0">
+          <properties>
+            <property name="_SKIPREASON" value="not ready" />
+          </properties>
+          <reason>
+            <message><![CDATA[not ready]]></message>
+          </reason>
+          <output><![CDATA[Saving results to: C:\Projects\tests1.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

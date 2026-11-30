@@ -1,0 +1,12 @@
+{
+  "name": "com.vice.build",
+  "version": "0.1.0",
+  "displayName": "Vice Build Helper",
+  "description": "Lets the Unity module of Vice Terminal run background builds (-executeMethod Vice.Build.ViceBuild.Run) and write a build size report. Editor-only; does nothing unless Vice starts Unity with -viceTarget. Safe to delete.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Vice Unity module",
+    "url": "https://github.com/OxygenButBeta/vice-unity"
+  },
+  "keywords": ["build", "vice"]
+}

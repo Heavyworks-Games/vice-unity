@@ -1,0 +1,1457 @@
+VBCSCompilerServerWatchdog: watching VBCSCompiler (PID 15148)
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.26f1 (de8167e7440c) revision 14582119'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-dev" at "2026-11-30T15:03:12.7109006Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 31797 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-30T15:03:12Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 14588, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              294bd71d6bc646cd9660e146aca2de85
+  Correlation Id:          63016dcea8b18e18d9c9772dceac57cb
+  External correlation Id: 1316025465826153977
+  Machine Id:              4KXLTE7O2M0bpjIoKsAvO4V6oF4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-dev" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-dev-notifications" at "2026-11-30T15:03:12.7558156Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18967713214061-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Projects\unity-test-proj
+-buildTarget
+Win64
+-logFile
+C:\Projects\build1.log
+-executeMethod
+Vice.Build.ViceBuild.Run
+-viceTarget
+Win64
+-viceOutput
+C:\Projects\unity-test-proj\Builds\Win64\0.3.1
+-viceVersion
+0.3.1
+-viceReport
+C:\Projects\unity-test-proj\Builds\Win64\0.3.1-vice-report.json
+Successfully changed project path to: C:\Projects\unity-test-proj
+C:/Projects/unity-test-proj
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [55724]  Target information:
+
+Player connection [55724]  * "[IP] 192.168.1.116 [Port] 55505 [Flags] 2 [Guid] 3139794435 [EditorId] 3139794435 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-E99Q1F2) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [55724] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [55724] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-58664" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Targeting platform: Win64
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.26f1 (de8167e7440c)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Projects/unity-test-proj/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 9070 XT (ID=0x7550)
+    Vendor:          ATI
+    VRAM:            16191 MB
+    App VRAM Budget: 15419 MB
+    Driver:          32.0.32029.2010
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56664
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002708 seconds.
+- Loaded All Assemblies, in  0.474 seconds
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.390 seconds
+Domain Reload Profiling: 859ms
+	BeginReloadAssembly (168ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (192ms)
+		LoadAssemblies (146ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (187ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (170ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (391ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (347ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (43ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (69ms)
+			ProcessInitializeOnLoadAttributes (141ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 39 packages:
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.xr)
+    com.unity.test-framework@1.6.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ext.nunit@2.0.5 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.hierarchycore)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[Package Manager] Done resolving packages in 0.64 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Lock file was modified
+[Package Manager] Registered 40 packages:
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.xr)
+    com.unity.test-framework@1.6.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ext.nunit@2.0.5 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Projects\unity-test-proj\Library\PackageCache\com.unity.modules.hierarchycore)
+  Embedded packages:
+    com.vice.build@file:C:\Projects\unity-test-proj\Packages\com.vice.build (location: C:\Projects\unity-test-proj\Packages\com.vice.build)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: Assembly Definition File(s) changed
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Projects\unity-test-proj\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 44.5895ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Projects/unity-test-proj
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 0s105ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.06 seconds), 0 items updated, 199 evaluated
+ExitCode: 0 Duration: 0s281ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 0 Duration: 1s658ms
+Finished compiling graph: 210 nodes, 1619 flattened edges (1551 ToBuild, 16 ToUse), maximum node priority 64
+[170/207    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.UnityAdditionalFile.txt
+[171/207    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.rsp2
+[172/207    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.dll.mvfrm.rsp
+[173/207    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.rsp
+[203/207    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.dll.mvfrm
+[204/207    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Vice.Build.Editor.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[205/207    0s] CopyFiles Library/ScriptAssemblies/Vice.Build.Editor.pdb
+[206/207    0s] CopyFiles Library/ScriptAssemblies/Vice.Build.Editor.dll
+*** Tundra build success (1.63 seconds), 8 items updated, 207 evaluated
+AssetDatabase: script compilation time: 2.501998s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.683 seconds
+Start importing Packages/com.vice.build using Guid(93fc4ca060820ce8c617bbcb44c261b4) (DefaultImporter) -> (artifact id: 'e2bac92043842a04e26ead4a78ad639f') in 0.0417785 seconds
+Start importing Packages/com.vice.build/Editor using Guid(cabf539e19ee1e64db826532dd3c3d89) (DefaultImporter) -> (artifact id: '937482d787cd0980b3555327c52112f1') in 0.0168423 seconds
+Start importing Packages/com.vice.build/Editor/Vice.Build.Editor.asmdef using Guid(62dfc7a246f98604c820bf6ba8ff8498) (AssemblyDefinitionImporter) -> (artifact id: 'f3b05d474e3937480e07d4d8df06589c') in 0.0093004 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.377 seconds
+Domain Reload Profiling: 1057ms
+	BeginReloadAssembly (381ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (82ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (155ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (231ms)
+		LoadAssemblies (302ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (30ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (14ms)
+			BuildScriptInfoCaches (9ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (378ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (264ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (86ms)
+			ProcessInitializeOnLoadMethodAttributes (46ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+Start importing Packages/com.vice.build/README.md using Guid(e32fbae4349d0484f839257662909462) (TextScriptImporter) -> (artifact id: 'e40c6b88767d5b2d3bf3d5c231931914') in 0.0267458 seconds
+Start importing Packages/com.vice.build/package.json using Guid(b76c70fda162c144ca528b80bd19a4b9) (PackageManifestImporter) -> (artifact id: '8cfaad6fc3eb8502af7876be6dc51e9e') in 0.0074597 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=87f0249ea83e12841bb72af6979760a4): Total: 4.616 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=679 ms
+		Asset DB Callback time: managed=50 ms, native=683 ms
+		Scripting: domain reloads=1, domain reload time=683 ms, compile time=2505 ms, other=10 ms
+		Project Asset Count: scripts=179, non-scripts=93
+		Asset File Changes: new=6, changed=6, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 680.805ms
+	ApplyChangesToAssetFolders: 0.887ms
+	Scan: 72.454ms
+	OnSourceAssetsModified: 1.183ms
+	CategorizeAssetsWithTransientArtifact: 4.196ms
+	ProcessAssetsWithTransientArtifactChanges: 5.696ms
+	CategorizeAssets: 5.598ms
+	ImportOutOfDateAssets: 490.472ms (-2124.529ms without children)
+		ImportManagerImport: 109.437ms (5.525ms without children)
+			ImportInProcess: 103.620ms
+			UpdateCategorizedAssets: 0.292ms
+		CompileScripts: 2504.503ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 0.532ms
+		ReloadImportedAssets: 0.002ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.120ms
+		InitializingProgressBar: 0.008ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.397ms
+	PostProcessAllAssets: 52.940ms
+	Hotreload: 1.980ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.151ms
+	PersistCurrentRevisions: 0.040ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 0.179ms
+	Untracked: 3298.579ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 30.287ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Scratch Game
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 468 unused Assets / (0.7 MB). Loaded Objects now: 1101.
+Memory consumption went from 95.4 MB to 94.6 MB.
+Total: 5.242200 ms (FindLiveObjects: 0.187000 ms CreateObjectMapping: 0.017100 ms MarkObjects: 4.193800 ms  DeleteObjects: 0.841800 ms)
+
+[ViceBuild] phase: Setting version 0.3.1
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: '41ff823fe66e7c0e7675f1927224c81e') in 0.0034286 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5828545aa16aa384f9c96c02157e9149): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[ViceBuild] phase: Building player
+[ViceBuild] target: StandaloneWindows64 location: C:\Projects\unity-test-proj\Builds\Win64\0.3.1\Scratch Game.exe
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 1.4462ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 0s39ms
+[             ] Require frontend run.  Library/Bee/1900b0aESkipCompile.dag couldn't be loaded
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aESkipCompile.dag.json" "Library/Bee/1900b0aESkipCompile-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 0 Duration: 0s209ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aESkipCompile.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 0 Duration: 0s414ms
+Finished compiling graph: 4 nodes, 5 flattened edges (5 ToBuild, 0 ToUse), maximum node priority 3
+[2/3        0s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (0.39 seconds), 1 items updated, 3 evaluated
+Asset Pipeline Refresh (id=bf9405e1c57ea554f9fd4317481e4229): Total: 0.012 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 19
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 1.9521ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 0s33ms
+[             ] Require frontend run.  Library/Bee/1900b0aP.dag couldn't be loaded
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aP.dag.json" "Library/Bee/1900b0aP-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 0 Duration: 0s227ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aP.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aP.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Projects/unity-test-proj
+Total cache size 269882465
+Total cache size after purge 267219077, took 00:00:00.5182785
+ExitCode: 0 Duration: 2s503ms
+Finished compiling graph: 99 nodes, 365 flattened edges (357 ToBuild, 4 ToUse), maximum node priority 15
+[ 1/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_28A17EC48AF31153.mvfrm
+[ 2/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_AD398F1DCF82E339.mvfrm
+[ 3/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_8D6017797D183D80.mvfrm
+[ 4/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VectorGraphicsModule.dll_1CAA6D06EDB74C1D.mvfrm
+[ 5/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.dll_ADD7959AC184D047.mvfrm
+[ 6/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_CD838A98C3B16990.mvfrm
+[ 7/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_6099604B2BE78B87.mvfrm
+[ 8/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_A29EF2F290228345.mvfrm
+[ 9/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AdaptivePerformanceModule.dll_073FCC41AD7B3D3F.mvfrm
+[10/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_694FA05AF3613457.mvfrm
+[11/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_3BC240A4CA81DF26.mvfrm
+[12/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_C77BA0571415430C.mvfrm
+[13/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_223317291DFC69DB.mvfrm
+[14/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_A87A062E011F4DEB.mvfrm
+[15/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_54F1DA2DA736B739.mvfrm
+[16/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_D47A5BEE0569FFF5.mvfrm
+[17/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_3AEB0649E10163BA.mvfrm
+[18/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConsentModule.dll_56C0A3B56F96F1F4.mvfrm
+[19/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_B358B44A1B83A6A1.mvfrm
+[20/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_4041345A7A29075D.mvfrm
+[21/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_83F5787EFC0FB936.mvfrm
+[22/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_D3ED52761FFADEB7.mvfrm
+[23/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_9D4F203CD0F59365.mvfrm
+[24/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_851B0C89628C5BA4.mvfrm
+[25/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIModule.dll_CF60F0A37C41E463.mvfrm
+[26/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_E056304F3F96D526.mvfrm
+[27/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UmbraModule.dll_234EB2468E45F95E.mvfrm
+[28/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_C5E15C5823A0570B.mvfrm
+[29/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsModule.dll_A502A79C07D827D0.mvfrm
+[30/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TilemapModule.dll_DD1B168E7C80DE13.mvfrm
+[31/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_CBE0279055D21E34.mvfrm
+[32/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainPhysicsModule.dll_85DDDFA574F3D061.mvfrm
+[33/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainModule.dll_3E1EAF0D64C3FD0A.mvfrm
+[34/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIElementsModule.dll_56DFE062BE8EAA6A.mvfrm
+[35/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreFontEngineModule.dll_714AFCB17CCC43AC.mvfrm
+[36/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_BF629BEBA3BB9DF0.mvfrm
+[37/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_B93333230C4FFCCA.mvfrm
+[38/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_52A17EFABB626E73.mvfrm
+[39/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_61CE7C6E1F0A9A77.mvfrm
+[40/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_79FA8DA5E189C391.mvfrm
+[41/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_3E7990B76A5D9885.mvfrm
+[42/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ShaderVariantAnalyticsModule.dll_FBA523FA8CCD9F35.mvfrm
+[43/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_0FC157683D2EF436.mvfrm
+[44/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_E7F41898ED1A8660.mvfrm
+[45/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_A2A0B5859E9A9E3F.mvfrm
+[46/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ShaderRuntimeModule.dll_B87927F2DAF67BC8.mvfrm
+[47/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsBackendPhysXModule.dll_E153B3CE90377FFE.mvfrm
+[48/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_23D8339E8F05B41C.mvfrm
+[49/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RenderAs2DModule.dll_6D3AA7CD1DF09F59.mvfrm
+[50/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PropertiesModule.dll_2C02E5473E965522.mvfrm
+[51/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_8DE0FAB44247E797.mvfrm
+[52/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.MultiplayerModule.dll_E0417CD7E4AF18FF.mvfrm
+[53/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PerformanceReportingModule.dll_2AA29F1409B7B8AD.mvfrm
+[54/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_856336D25BB0D5D4.mvfrm
+[55/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.Physics2DModule.dll_F9DF7F0E707FDACE.mvfrm
+[56/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_55A4C7E2B10820B8.mvfrm
+[57/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.MarshallingModule.dll_0901FEE0100FB8D9.mvfrm
+[58/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InsightsModule.dll_5DC60FB5DAD55F0A.mvfrm
+[59/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_0EEFCDDE7757728F.mvfrm
+[60/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.JSONSerializeModule.dll_88B908008A2E71DD.mvfrm
+[61/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_8BB01892C600F8E6.mvfrm
+[62/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.HotReloadModule.dll_2E824D23AAB5FEBB.mvfrm
+[63/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputLegacyModule.dll_F1DE7B69C3D94178.mvfrm
+[64/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputForUIModule.dll_017A00222BCB8DA2.mvfrm
+[65/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.rsp2
+[66/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.UnityAdditionalFile.txt
+[67/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.dll.mvfrm.rsp
+[68/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.rsp2
+[69/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.UnityAdditionalFile.txt
+[70/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.dll.mvfrm.rsp
+[71/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.rsp
+[72/98      0s] WriteText Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.rsp
+[73/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IdentifiersModule.dll_3922E840EE60599F.mvfrm
+[74/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_D071E1207A7F4BE5.mvfrm
+[75/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GraphicsStateCollectionSerializerModule.dll_8C7C1484DD76633B.mvfrm
+[76/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_E0D9A594C750E1CC.mvfrm
+[77/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.HierarchyCoreModule.dll_9FBC1B9EF9A06A49.mvfrm
+[78/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_6C299B83BBA9C6D1.mvfrm
+[79/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DSPGraphModule.dll_C950A88EC2B8E0AC.mvfrm
+[80/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_3250ED85ED9F4A46.mvfrm
+[81/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_FEC7A608CBAAF0E6.mvfrm
+[82/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DirectorModule.dll_C3FF472550580F8B.mvfrm
+[83/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ContentLoadModule.dll_F9AFB98BFA6A3374.mvfrm
+[84/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_1FBE1AE243DC40F2.mvfrm
+[85/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterInputModule.dll_1757FD90198C2DBF.mvfrm
+[86/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClothModule.dll_0F626328DB3C2CCF.mvfrm
+[87/98      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CoreModule.dll_F300C532622AB5EE.mvfrm
+[88/98      0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.dll.mvfrm
+[89/98      0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.dll.mvfrm
+[90/98      0s] Csc Library/Bee/artifacts/1900b0aP.dag/Scratch.Runtime.dll (+2 others)
+[91/98      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Scratch.Runtime.pdb
+[92/98      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Scratch.Runtime.dll
+[93/98      0s] Csc Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aP.dag/Unity.Multiplayer.Center.Common.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[94/98      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Multiplayer.Center.Common.dll
+[95/98      0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Multiplayer.Center.Common.pdb
+[97/98      0s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (2.47 seconds), 96 items updated, 98 evaluated
+Opening scene 'Assets/Scenes/Main.unity'
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Main.unity'
+	Deserialize:            1.368 ms
+	Integration:            16.725 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       17.772 ms
+	Total Operation Time:   35.869 ms
+Unloading 27 unused Assets / (0.8 MB). Loaded Objects now: 1128.
+Memory consumption went from 107.8 MB to 107.0 MB.
+Total: 3.842200 ms (FindLiveObjects: 0.086700 ms CreateObjectMapping: 0.008700 ms MarkObjects: 3.401200 ms  DeleteObjects: 0.344800 ms)
+
+Created GICache directory at C:/Users/dev/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.052s, timestamps: [11.063 - 11.115]
+Total cache size 267253041
+Total cache size after purge 267253041, took 00:00:00.2416055
+
+
+Mono dependencies included in the build
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - Microsoft.Build.Utilities.v4.0.dll
+Dependency assembly - System.Workflow.Runtime.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - Mono.Parallel.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - System.Web.Razor.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.Web.Http.SelfHost.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.Web.Http.WebHost.dll
+Dependency assembly - Mono.Profiler.Log.dll
+Dependency assembly - Microsoft.Build.Tasks.v4.0.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - ICSharpCode.SharpZipLib.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.Reactive.Observable.Aliases.dll
+Dependency assembly - System.Reactive.Windows.Forms.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - System.Net.Http.Rtc.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - cscompmgd.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Web.WebPages.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - Mono.CompilerServices.SymbolWriter.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - PEAPI.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - System.Web.WebPages.Razor.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - System.Web.Abstractions.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - RabbitMQ.Client.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Reactive.Providers.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - System.Reactive.Debugger.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - System.Web.Mobile.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - System.Reactive.PlatformServices.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - System.Reactive.Experimental.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - System.Threading.Tasks.Dataflow.dll
+Dependency assembly - WebMatrix.Data.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - System.Reactive.Runtime.Remoting.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - IBM.Data.DB2.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Web.WebPages.Deployment.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - Scratch.Runtime.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - Mono.Cairo.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - Mono.XBuild.Tasks.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.Reactive.Interfaces.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - CustomMarshalers.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Workflow.Activities.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - Microsoft.Build.Framework.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - Mono.Security.Win32.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - Microsoft.VisualC.dll
+Dependency assembly - Mono.Messaging.RabbitMQ.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - Unity.Multiplayer.Center.Common.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - Mono.Tasklets.dll
+Dependency assembly - Novell.Directory.Ldap.dll
+Dependency assembly - SystemWebTestShim.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.Net.Http.Formatting.dll
+Dependency assembly - WindowsBase.dll
+Dependency assembly - System.Web.Routing.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - Commons.Xml.Relaxng.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.Json.Microsoft.dll
+Dependency assembly - System.Reactive.Windows.Threading.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - monodoc.dll
+Dependency assembly - System.Reactive.Core.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - SMDiagnostics.dll
+Dependency assembly - System.Deployment.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - Mono.Simd.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - Mono.Posix.dll
+Dependency assembly - Mono.WebBrowser.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - Mono.Http.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - Microsoft.Build.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.Web.Mvc.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Reactive.Linq.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - Mono.Management.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - Microsoft.Web.Infrastructure.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - Microsoft.Build.Engine.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - System.Data.SqlClient.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.Web.Http.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - System.Net.Cache.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - Mono.Btls.Interface.dll
+Dependency assembly - Mono.Options.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - Mono.Messaging.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - System.Workflow.ComponentModel.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - Mono.C5.dll
+Dependency assembly - Mono.CSharp.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.Dynamic.dll
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (0.8 MB). Loaded Objects now: 1122.
+Memory consumption went from 96.2 MB to 95.4 MB.
+Total: 5.713800 ms (FindLiveObjects: 0.161200 ms CreateObjectMapping: 0.016500 ms MarkObjects: 5.031300 ms  DeleteObjects: 0.503000 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 1122.
+Memory consumption went from 95.4 MB to 95.4 MB.
+Total: 5.565400 ms (FindLiveObjects: 0.187700 ms CreateObjectMapping: 0.016700 ms MarkObjects: 5.352100 ms  DeleteObjects: 0.006500 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 179 unused Assets / (150.4 MB). Loaded Objects now: 1122.
+Memory consumption went from 246.3 MB to 95.9 MB.
+Total: 25.425700 ms (FindLiveObjects: 0.047000 ms CreateObjectMapping: 0.009100 ms MarkObjects: 4.304500 ms  DeleteObjects: 21.063800 ms)
+
+Compiling shader "Standard"
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.11 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Serialized binary data for shader Standard in 0.00s
+Compiling shader "Skybox/Procedural"
+Serialized binary data for shader Skybox/Procedural in 0.00s
+Compiling shader "Legacy Shaders/VertexLit"
+Serialized binary data for shader Legacy Shaders/VertexLit in 0.00s
+Compiling shader "Legacy Shaders/Diffuse"
+Serialized binary data for shader Legacy Shaders/Diffuse in 0.00s
+Compiling shader "Hidden/Internal-StencilWrite"
+Serialized binary data for shader Hidden/Internal-StencilWrite in 0.00s
+Compiling shader "Hidden/Internal-DepthNormalsTexture"
+Serialized binary data for shader Hidden/Internal-DepthNormalsTexture in 0.00s
+Compiling shader "Hidden/Internal-ScreenSpaceShadows"
+Serialized binary data for shader Hidden/Internal-ScreenSpaceShadows in 0.00s
+Compiling shader "Hidden/Internal-CombineDepthNormals"
+Serialized binary data for shader Hidden/Internal-CombineDepthNormals in 0.00s
+Compiling shader "Hidden/BlitCopy"
+Serialized binary data for shader Hidden/BlitCopy in 0.00s
+Compiling shader "Hidden/BlitCopyDepth"
+Serialized binary data for shader Hidden/BlitCopyDepth in 0.00s
+Compiling shader "Hidden/ConvertTexture"
+Serialized binary data for shader Hidden/ConvertTexture in 0.00s
+Compiling shader "Hidden/Internal-DeferredShading"
+Serialized binary data for shader Hidden/Internal-DeferredShading in 0.00s
+Compiling shader "Hidden/Internal-DeferredReflections"
+Serialized binary data for shader Hidden/Internal-DeferredReflections in 0.00s
+Compiling shader "Hidden/Internal-MotionVectors"
+Serialized binary data for shader Hidden/Internal-MotionVectors in 0.00s
+Compiling shader "Hidden/Internal-Flare"
+Serialized binary data for shader Hidden/Internal-Flare in 0.00s
+Compiling shader "Hidden/Internal-Halo"
+Serialized binary data for shader Hidden/Internal-Halo in 0.00s
+Compiling shader "Hidden/BlitCopyWithDepth"
+Serialized binary data for shader Hidden/BlitCopyWithDepth in 0.00s
+Compiling shader "Hidden/BlitToDepth"
+Serialized binary data for shader Hidden/BlitToDepth in 0.00s
+Compiling shader "Hidden/BlitToDepth_MSAA"
+Serialized binary data for shader Hidden/BlitToDepth_MSAA in 0.00s
+Compiling shader "Hidden/BlitCopyHDRTonemap"
+Serialized binary data for shader Hidden/BlitCopyHDRTonemap in 0.00s
+Compiling shader "Hidden/Internal-DebugPattern"
+Serialized binary data for shader Hidden/Internal-DebugPattern in 0.00s
+Compiling shader "Hidden/Internal-GUITextureClip"
+Serialized binary data for shader Hidden/Internal-GUITextureClip in 0.00s
+Compiling shader "Hidden/Internal-GUITextureClipText"
+Serialized binary data for shader Hidden/Internal-GUITextureClipText in 0.00s
+Compiling shader "Hidden/Internal-GUITexture"
+Serialized binary data for shader Hidden/Internal-GUITexture in 0.00s
+Compiling shader "Hidden/Internal-GUITextureBlit"
+Serialized binary data for shader Hidden/Internal-GUITextureBlit in 0.00s
+Compiling shader "Hidden/Internal-GUIRoundedRect"
+Serialized binary data for shader Hidden/Internal-GUIRoundedRect in 0.00s
+Compiling shader "Hidden/Internal-GUIRoundedRectWithColorPerBorder"
+Serialized binary data for shader Hidden/Internal-GUIRoundedRectWithColorPerBorder in 0.00s
+Compiling shader "Hidden/Internal-UIRDefault"
+Serialized binary data for shader Hidden/Internal-UIRDefault in 0.00s
+Compiling shader "Hidden/Internal-UIRAtlasBlitCopy"
+Serialized binary data for shader Hidden/Internal-UIRAtlasBlitCopy in 0.00s
+Compiling shader "Sprites/Default"
+Serialized binary data for shader Sprites/Default in 0.00s
+Compiling shader "Sprites/Mask"
+Serialized binary data for shader Sprites/Mask in 0.00s
+Compiling shader "UI/Default"
+Serialized binary data for shader UI/Default in 0.00s
+Compiling shader "UI/DefaultETC1"
+Serialized binary data for shader UI/DefaultETC1 in 0.00s
+Compiling shader "Hidden/CubeBlur"
+Serialized binary data for shader Hidden/CubeBlur in 0.00s
+Compiling shader "Hidden/CubeCopy"
+Serialized binary data for shader Hidden/CubeCopy in 0.00s
+Compiling shader "Hidden/CubeBlend"
+Serialized binary data for shader Hidden/CubeBlend in 0.00s
+Compiling shader "Hidden/VR/BlitTexArraySlice"
+Serialized binary data for shader Hidden/VR/BlitTexArraySlice in 0.00s
+Compiling shader "Hidden/Internal-ODSWorldTexture"
+Serialized binary data for shader Hidden/Internal-ODSWorldTexture in 0.00s
+Compiling shader "Hidden/Internal-CubemapToEquirect"
+Serialized binary data for shader Hidden/Internal-CubemapToEquirect in 0.00s
+Compiling shader "Hidden/VR/BlitFromTex2DToTexArraySlice"
+Serialized binary data for shader Hidden/VR/BlitFromTex2DToTexArraySlice in 0.00s
+Compiling shader "Hidden/VideoComposite"
+Serialized binary data for shader Hidden/VideoComposite in 0.00s
+Compiling shader "Hidden/VideoDecode"
+Serialized binary data for shader Hidden/VideoDecode in 0.00s
+Compiling shader "Hidden/TextCore/Distance Field SSD"
+Serialized binary data for shader Hidden/TextCore/Distance Field SSD in 0.00s
+Compiling shader "Hidden/Physics2D/SDF_CircleGeometry"
+Serialized binary data for shader Hidden/Physics2D/SDF_CircleGeometry in 0.00s
+Compiling shader "Hidden/Physics2D/SDF_CapsuleGeometry"
+Serialized binary data for shader Hidden/Physics2D/SDF_CapsuleGeometry in 0.00s
+Compiling shader "Hidden/Physics2D/SDF_PolygonGeometry"
+Serialized binary data for shader Hidden/Physics2D/SDF_PolygonGeometry in 0.00s
+Compiling shader "Hidden/Physics2D/SDF_Line"
+Serialized binary data for shader Hidden/Physics2D/SDF_Line in 0.00s
+Compiling shader "Hidden/Physics2D/SDF_Point"
+Serialized binary data for shader Hidden/Physics2D/SDF_Point in 0.00s
+SpriteAtlasDatabase::Cleanup
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 0.7987ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player4732b4d4.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: C:/Projects/unity-test-proj
+[             ] Require frontend run.  Library/Bee/Player4732b4d4.dag couldn't be loaded
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Player4732b4d4.dag.json" "Library/Bee/Player4732b4d4-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 0s27ms
+DisplayProgressbar: Incremental Player Build
+ExitCode: 0 Duration: 0s799ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player4732b4d4.dag" --dagfilejson="Library\Bee\Player4732b4d4.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: C:/Projects/unity-test-proj
+Finished compiling graph: 48 nodes, 94 flattened edges (94 ToBuild, 0 ToUse), maximum node priority 8
+[ 1/47      0s] WriteText Library/Bee/artifacts/csharpactions/dummy-FeaturesChecked.txt_mv20.info
+[ 2/47      0s] WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info
+[ 3/47      0s] WriteText Library/Bee/artifacts/csharpactions/boot.config_tyr4.info
+[ 4/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/app.info
+[ 5/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.5/machine.config
+[ 6/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.5/web.config
+[ 7/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.0/web.config
+[ 8/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/2.0/web.config
+[ 9/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/2.0/settings.map
+[10/47      0s] WriteResponseFile Library/Bee/artifacts/rsp/8498918506880189659.rsp
+[11/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.0/machine.config
+[12/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx
+[13/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser
+[14/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/browscap.ini
+[15/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/config
+[16/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx
+[17/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/2.0/machine.config
+[18/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx
+[19/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Resources/unity default resources
+[20/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/sharedassets0.assets
+[21/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/sharedassets0.assets.resS
+[22/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/ScriptingAssemblies.json
+[23/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/RuntimeInitializeOnLoads.json
+[24/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/resources.assets.resS
+[25/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Resources/unity_builtin_extra
+[26/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/level0
+[27/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/resources.assets
+[28/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.5/settings.map
+[29/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/globalgamemanagers.assets.resS
+[30/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/globalgamemanagers.assets
+[31/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/globalgamemanagers
+[32/47      0s] CopyFiles Builds/Win64/0.3.1/D3D12/D3D12Core.dll
+[33/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser
+[34/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.0/settings.map
+[35/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser
+[36/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game.exe
+[37/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/etc/mono/mconfig/config.xml
+[38/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll
+[39/47      0s] CopyFiles Builds/Win64/0.3.1/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll
+[40/47      0s] CopyFiles Builds/Win64/0.3.1/UnityCrashHandler64.exe
+[41/47      0s] CopyFiles Builds/Win64/0.3.1/UnityPlayer.dll
+[42/47      0s] AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config
+[43/47      0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/boot.config
+[44/47      0s] UnityLinker C:/Projects/unity-test-proj/Library/Bee/artifacts/unitylinker_dwek.traceevents
+C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\il2cpp\build\deploy\UnityLinker.exe @Library\Bee\artifacts\rsp\8498918506880189659.rsp
+*** Tundra requires additional run (13.34 seconds), 44 items updated, 47 evaluated
+*** Additional run caused by: contents change of Library/Bee/artifacts/WinPlayerBuildProgram/ManagedStripped
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Player4732b4d4.dag.json" "Library/Bee/Player4732b4d4-inputdata.json" "Library\Bee\buildprogram1.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 13s
+ExitCode: 0 Duration: 0s296ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player4732b4d4.dag" --dagfilejson="Library\Bee\Player4732b4d4.dag.json" --profile="Library/Bee/backend3.traceevents" Player
+WorkingDir: C:/Projects/unity-test-proj
+Finished compiling graph: 360 nodes, 926 flattened edges (926 ToBuild, 0 ToUse), maximum node priority 216
+[           0s] Delete 1 artifact files that are no longer in use. (like Library\Bee\artifacts\csharpactions\dummy-FeaturesChecked.txt_mv20.info)
+[  4/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VideoModule-FeaturesChecked.txt_mt2t.info
+[  5/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityWebRequestModule-FeaturesChecked.txt_b1wr.info
+[  6/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Xml-FeaturesChecked.txt_wcjl.info
+[  7/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Security-FeaturesChecked.txt_1xux.info
+[  8/359    0s] WriteText Library/Bee/artifacts/csharpactions/System-FeaturesChecked.txt_vic3.info
+[  9/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Data-FeaturesChecked.txt_vhp1.info
+[ 10/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.NVIDIAModule-FeaturesChecked.txt_eiz4.info
+[ 11/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Core-FeaturesChecked.txt_och0.info
+[ 12/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Data.DataSetExtensions-FeaturesChecked.txt_pams.info
+[ 13/359    0s] WriteText Library/Bee/artifacts/csharpactions/Scratch.Runtime-FeaturesChecked.txt_yzhm.info
+[ 15/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.ComponentModel.Composition-FeaturesChecked.txt_91q2.info
+[ 16/359    0s] WriteText Library/Bee/artifacts/csharpactions/netstandard-FeaturesChecked.txt_0cit.info
+[ 18/359    0s] WriteText Library/Bee/artifacts/csharpactions/mscorlib-FeaturesChecked.txt_9kc9.info
+[ 19/359    0s] WriteText Library/Bee/artifacts/csharpactions/Mono.Security-FeaturesChecked.txt_dyiy.info
+[ 20/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.XRModule-FeaturesChecked.txt_pvv9.info
+[ 21/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityConnectModule-FeaturesChecked.txt_wobe.info
+[ 22/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.WindModule-FeaturesChecked.txt_3z9k.info
+[ 23/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VRModule-FeaturesChecked.txt_fad4.info
+[ 24/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VirtualTexturingModule-FeaturesChecked.txt_s30u.info
+[ 25/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TLSModule-FeaturesChecked.txt_yqwi.info
+[ 26/359    0s] WriteText Library/Bee/artifacts/csharpactions/Unity.Multiplayer.Center.Common-FeaturesChecked.txt_h48p.info
+[ 27/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.StreamingModule-FeaturesChecked.txt_pydr.info
+[ 28/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.DSPGraphModule-FeaturesChecked.txt_8ndh.info
+[ 29/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ShaderRuntimeModule-FeaturesChecked.txt_e9ep.info
+[ 30/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Net.Http-FeaturesChecked.txt_iku7.info
+[ 31/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AnimationModule-FeaturesChecked.txt_ryhl.info
+[ 32/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AMDModule-FeaturesChecked.txt_v240.info
+[ 33/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AndroidJNIModule-FeaturesChecked.txt_p2rr.info
+[ 34/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AudioModule-FeaturesChecked.txt_dmkb.info
+[ 35/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ARModule-FeaturesChecked.txt_41lh.info
+[ 36/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AIModule-FeaturesChecked.txt_b24d.info
+[ 37/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AssetBundleModule-FeaturesChecked.txt_1jdn.info
+[ 38/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ClusterRendererModule-FeaturesChecked.txt_ssow.info
+[ 39/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Numerics-FeaturesChecked.txt_bd3w.info
+[ 40/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ContentLoadModule-FeaturesChecked.txt_iz9q.info
+[ 41/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ClusterInputModule-FeaturesChecked.txt_frb1.info
+[ 42/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ClothModule-FeaturesChecked.txt_df2e.info
+[ 43/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.CrashReportingModule-FeaturesChecked.txt_2398.info
+[ 44/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.CoreModule-FeaturesChecked.txt_ezkd.info
+[ 45/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.GIModule-FeaturesChecked.txt_p171.info
+[ 46/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.GraphicsStateCollectionSerializerModule-FeaturesChecked.txt_teqg.info
+[ 47/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine-FeaturesChecked.txt_1bd3.info
+[ 48/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.GridModule-FeaturesChecked.txt_p67v.info
+[ 49/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.HierarchyCoreModule-FeaturesChecked.txt_rufr.info
+[ 50/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.GameCenterModule-FeaturesChecked.txt_uhhl.info
+[ 51/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.DirectorModule-FeaturesChecked.txt_rfay.info
+[ 52/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.HotReloadModule-FeaturesChecked.txt_p7t3.info
+[ 53/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.HierarchyModule-FeaturesChecked.txt_cyms.info
+[ 54/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.IMGUIModule-FeaturesChecked.txt_eqp3.info
+[ 55/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.IdentifiersModule-FeaturesChecked.txt_l52h.info
+[ 56/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.InputForUIModule-FeaturesChecked.txt_inc2.info
+[ 57/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ImageConversionModule-FeaturesChecked.txt_kvxg.info
+[ 58/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.InputLegacyModule-FeaturesChecked.txt_y8g4.info
+[ 59/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.InsightsModule-FeaturesChecked.txt_ei8i.info
+[ 60/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.InputModule-FeaturesChecked.txt_hmqk.info
+[ 61/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.LocalizationModule-FeaturesChecked.txt_gh92.info
+[ 62/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ParticleSystemModule-FeaturesChecked.txt_8t4d.info
+[ 63/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Configuration-FeaturesChecked.txt_nqsf.info
+[ 64/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.MultiplayerModule-FeaturesChecked.txt_d35b.info
+[ 65/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.JSONSerializeModule-FeaturesChecked.txt_fm7j.info
+[ 66/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.MarshallingModule-FeaturesChecked.txt_ru2c.info
+[ 67/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.PerformanceReportingModule-FeaturesChecked.txt_drqr.info
+[ 68/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.Physics2DModule-FeaturesChecked.txt_cj5q.info
+[ 69/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.PhysicsModule-FeaturesChecked.txt_2kc2.info
+[ 70/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.PhysicsBackendPhysXModule-FeaturesChecked.txt_cfnn.info
+[ 71/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.ServiceModel.Internals-FeaturesChecked.txt_hhne.info
+[ 72/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.PropertiesModule-FeaturesChecked.txt_e859.info
+[ 73/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.RenderAs2DModule-FeaturesChecked.txt_x91e.info
+[ 74/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule-FeaturesChecked.txt_5e3c.info
+[ 75/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ShaderVariantAnalyticsModule-FeaturesChecked.txt_lj2r.info
+[ 76/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.ScreenCaptureModule-FeaturesChecked.txt_dnv7.info
+[ 77/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TextCoreFontEngineModule-FeaturesChecked.txt_k50w.info
+[ 78/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SpriteShapeModule-FeaturesChecked.txt_fn2f.info
+[ 79/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SharedInternalsModule-FeaturesChecked.txt_0vls.info
+[ 80/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Xml.Linq-FeaturesChecked.txt_s1tc.info
+[ 81/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SpriteMaskModule-FeaturesChecked.txt_80xg.info
+[ 82/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TerrainModule-FeaturesChecked.txt_wxmw.info
+[ 83/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TerrainPhysicsModule-FeaturesChecked.txt_5hsl.info
+[ 84/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AdaptivePerformanceModule-FeaturesChecked.txt_dfzh.info
+[ 85/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TextCoreTextEngineModule-FeaturesChecked.txt_uyte.info
+[ 86/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UIModule-FeaturesChecked.txt_rlwj.info
+[ 87/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TextRenderingModule-FeaturesChecked.txt_ibdi.info
+[ 88/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AccessibilityModule-FeaturesChecked.txt_tops.info
+[ 89/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SubsystemsModule-FeaturesChecked.txt_nywe.info
+[ 90/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Runtime.Serialization-FeaturesChecked.txt_37nq.info
+[ 91/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityAnalyticsCommonModule-FeaturesChecked.txt_nc1m.info
+[ 92/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.TilemapModule-FeaturesChecked.txt_xb4c.info
+[ 93/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.IO.Compression-FeaturesChecked.txt_f62v.info
+[ 94/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityAnalyticsModule-FeaturesChecked.txt_gvtj.info
+[ 95/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.EnterpriseServices-FeaturesChecked.txt_kt5q.info
+[ 96/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.IO.Compression.FileSystem-FeaturesChecked.txt_caef.info
+[ 97/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UmbraModule-FeaturesChecked.txt_cv7q.info
+[ 98/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityCurlModule-FeaturesChecked.txt_sheb.info
+[ 99/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityWebRequestTextureModule-FeaturesChecked.txt_y9fk.info
+[100/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityWebRequestAudioModule-FeaturesChecked.txt_5ujt.info
+[101/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Drawing-FeaturesChecked.txt_vy29.info
+[102/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityWebRequestAssetBundleModule-FeaturesChecked.txt_5xwn.info
+[103/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityWebRequestWWWModule-FeaturesChecked.txt_u1d6.info
+[104/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UIElementsModule-FeaturesChecked.txt_28gs.info
+[105/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.UnityConsentModule-FeaturesChecked.txt_s5qy.info
+[106/359    0s] WriteText Library/Bee/artifacts/csharpactions/System.Transactions-FeaturesChecked.txt_ugsj.info
+[107/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VFXModule-FeaturesChecked.txt_7vv1.info
+[108/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SubstanceModule-FeaturesChecked.txt_rpif.info
+[109/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VectorGraphicsModule-FeaturesChecked.txt_11bp.info
+[110/359    0s] WriteText Library/Bee/artifacts/csharpactions/UnityEngine.VehiclesModule-FeaturesChecked.txt_qeat.info
+[111/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityWebRequestWWWModule-FeaturesChecked.txt
+[112/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityCurlModule-FeaturesChecked.txt
+[113/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UmbraModule-FeaturesChecked.txt
+[114/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SubstanceModule-FeaturesChecked.txt
+[115/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VehiclesModule-FeaturesChecked.txt
+[116/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityWebRequestAudioModule-FeaturesChecked.txt
+[117/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.IO.Compression.FileSystem-FeaturesChecked.txt
+[118/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.EnterpriseServices-FeaturesChecked.txt
+[119/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityWebRequestTextureModule-FeaturesChecked.txt
+[120/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Transactions-FeaturesChecked.txt
+[121/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityConsentModule-FeaturesChecked.txt
+[122/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityWebRequestAssetBundleModule-FeaturesChecked.txt
+[123/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Drawing-FeaturesChecked.txt
+[124/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VFXModule-FeaturesChecked.txt
+[125/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VectorGraphicsModule-FeaturesChecked.txt
+[126/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UIModule-FeaturesChecked.txt
+[127/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TextRenderingModule-FeaturesChecked.txt
+[128/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TilemapModule-FeaturesChecked.txt
+[129/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityAnalyticsCommonModule-FeaturesChecked.txt
+[130/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AccessibilityModule-FeaturesChecked.txt
+[131/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SubsystemsModule-FeaturesChecked.txt
+[132/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.IO.Compression-FeaturesChecked.txt
+[133/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityAnalyticsModule-FeaturesChecked.txt
+[134/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TerrainPhysicsModule-FeaturesChecked.txt
+[135/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SpriteMaskModule-FeaturesChecked.txt
+[136/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TerrainModule-FeaturesChecked.txt
+[137/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TextCoreTextEngineModule-FeaturesChecked.txt
+[138/359    1s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UIElementsModule-FeaturesChecked.txt
+[139/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AdaptivePerformanceModule-FeaturesChecked.txt
+[140/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Xml.Linq-FeaturesChecked.txt
+[141/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Runtime.Serialization-FeaturesChecked.txt
+[142/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TextCoreFontEngineModule-FeaturesChecked.txt
+[143/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ScreenCaptureModule-FeaturesChecked.txt
+[144/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SpriteShapeModule-FeaturesChecked.txt
+[145/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule-FeaturesChecked.txt
+[146/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SharedInternalsModule-FeaturesChecked.txt
+[147/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ShaderVariantAnalyticsModule-FeaturesChecked.txt
+[148/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.RenderAs2DModule-FeaturesChecked.txt
+[149/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.ServiceModel.Internals-FeaturesChecked.txt
+[150/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PerformanceReportingModule-FeaturesChecked.txt
+[151/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PhysicsBackendPhysXModule-FeaturesChecked.txt
+[152/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PropertiesModule-FeaturesChecked.txt
+[153/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MultiplayerModule-FeaturesChecked.txt
+[154/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PhysicsModule-FeaturesChecked.txt
+[155/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.JSONSerializeModule-FeaturesChecked.txt
+[156/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MarshallingModule-FeaturesChecked.txt
+[157/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.LocalizationModule-FeaturesChecked.txt
+[158/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputModule-FeaturesChecked.txt
+[159/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.Physics2DModule-FeaturesChecked.txt
+[160/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ParticleSystemModule-FeaturesChecked.txt
+[161/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InsightsModule-FeaturesChecked.txt
+[162/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Configuration-FeaturesChecked.txt
+[163/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputLegacyModule-FeaturesChecked.txt
+[164/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ImageConversionModule-FeaturesChecked.txt
+[165/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.IdentifiersModule-FeaturesChecked.txt
+[166/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HotReloadModule-FeaturesChecked.txt
+[167/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputForUIModule-FeaturesChecked.txt
+[168/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HierarchyModule-FeaturesChecked.txt
+[169/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.IMGUIModule-FeaturesChecked.txt
+[170/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.DirectorModule-FeaturesChecked.txt
+[171/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GraphicsStateCollectionSerializerModule-FeaturesChecked.txt
+[172/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GridModule-FeaturesChecked.txt
+[173/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GIModule-FeaturesChecked.txt
+[174/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GameCenterModule-FeaturesChecked.txt
+[175/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine-FeaturesChecked.txt
+[176/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HierarchyCoreModule-FeaturesChecked.txt
+[177/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClusterInputModule-FeaturesChecked.txt
+[178/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.CrashReportingModule-FeaturesChecked.txt
+[179/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClothModule-FeaturesChecked.txt
+[180/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClusterRendererModule-FeaturesChecked.txt
+[181/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ContentLoadModule-FeaturesChecked.txt
+[182/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.CoreModule-FeaturesChecked.txt
+[183/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Numerics-FeaturesChecked.txt
+[184/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AIModule-FeaturesChecked.txt
+[185/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.ServiceModel.Internals.dll
+[186/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll
+[187/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.InsightsModule.dll
+[188/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.DirectorModule.dll
+[189/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.DSPGraphModule.dll
+[190/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VehiclesModule.dll
+[191/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.EnterpriseServices.dll
+[192/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TilemapModule.dll
+[193/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TerrainModule.dll
+[194/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.PhysicsModule.dll
+[195/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UIModule.dll
+[196/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AssetBundleModule-FeaturesChecked.txt
+[197/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ARModule.dll
+[198/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.GIModule.dll
+[199/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Configuration.dll
+[200/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VRModule.dll
+[201/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll
+[202/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ARModule-FeaturesChecked.txt
+[203/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VirtualTexturingModule.dll
+[204/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.IdentifiersModule.dll
+[205/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.MarshallingModule.dll
+[206/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.InputLegacyModule.dll
+[207/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AssetBundleModule.dll
+[208/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.SpriteShapeModule.dll
+[209/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.MultiplayerModule.dll
+[210/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ContentLoadModule.dll
+[211/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.IO.Compression.FileSystem.dll
+[212/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.XRModule.dll
+[213/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AMDModule-FeaturesChecked.txt
+[214/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ClusterInputModule.dll
+[215/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.LocalizationModule.dll
+[216/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityConsentModule.dll
+[217/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AnimationModule-FeaturesChecked.txt
+[218/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll
+[219/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.GridModule.dll
+[220/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.WindModule.dll
+[221/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.CoreModule.dll
+[222/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AudioModule-FeaturesChecked.txt
+[223/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityConnectModule.dll
+[224/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.RenderAs2DModule.dll
+[225/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.SubsystemsModule.dll
+[226/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.SpriteMaskModule.dll
+[227/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AIModule.dll
+[228/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.PropertiesModule.dll
+[229/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.InputForUIModule.dll
+[230/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.GameCenterModule.dll
+[231/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AndroidJNIModule-FeaturesChecked.txt
+[232/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AndroidJNIModule.dll
+[233/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Net.Http-FeaturesChecked.txt
+[234/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll
+[235/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/netstandard.dll
+[236/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.Multiplayer.Center.Common-FeaturesChecked.txt
+[237/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ShaderRuntimeModule-FeaturesChecked.txt
+[238/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.dll
+[239/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.DSPGraphModule-FeaturesChecked.txt
+[240/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.ComponentModel.Composition.dll
+[241/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Core.dll
+[242/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll
+[243/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/Mono.Security.dll
+[244/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VRModule-FeaturesChecked.txt
+[245/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.NVIDIAModule.dll
+[246/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Drawing.dll
+[247/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Runtime.Serialization.dll
+[248/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Net.Http.dll
+[249/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Xml.Linq.dll
+[250/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Data.dll
+[251/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Numerics.dll
+[252/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.TLSModule-FeaturesChecked.txt
+[253/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ClusterRendererModule.dll
+[254/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityWebRequestModule.dll
+[255/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll
+[256/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UIElementsModule.dll
+[257/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Transactions.dll
+[258/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/Unity.Multiplayer.Center.Common.dll
+[259/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll
+[260/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll
+[261/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.PerformanceReportingModule.dll
+[262/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Data.DataSetExtensions.dll
+[263/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/Scratch.Runtime.dll
+[264/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.StreamingModule-FeaturesChecked.txt
+[265/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VirtualTexturingModule-FeaturesChecked.txt
+[266/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.WindModule-FeaturesChecked.txt
+[267/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Security.dll
+[268/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ClothModule.dll
+[269/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AudioModule.dll
+[270/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.Xml.dll
+[271/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VideoModule.dll
+[272/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.IMGUIModule.dll
+[273/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.InputModule.dll
+[274/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UmbraModule.dll
+[275/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.dll
+[276/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll
+[277/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AnimationModule.dll
+[278/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.HierarchyModule.dll
+[279/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.StreamingModule.dll
+[280/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityCurlModule.dll
+[281/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.HotReloadModule.dll
+[282/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.SubstanceModule.dll
+[283/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.Physics2DModule.dll
+[284/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.JSONSerializeModule.dll
+[285/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AccessibilityModule.dll
+[286/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ScreenCaptureModule.dll
+[287/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.HierarchyCoreModule.dll
+[288/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TextRenderingModule.dll
+[289/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ShaderRuntimeModule.dll
+[290/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.XRModule-FeaturesChecked.txt
+[291/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityWebRequestModule-FeaturesChecked.txt
+[292/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityAnalyticsModule.dll
+[293/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Data.DataSetExtensions-FeaturesChecked.txt
+[294/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.CrashReportingModule.dll
+[295/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TerrainPhysicsModule.dll
+[296/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VectorGraphicsModule.dll
+[297/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ParticleSystemModule.dll
+[298/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll
+[299/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.SharedInternalsModule.dll
+[300/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.ImageConversionModule.dll
+[301/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll
+[302/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.AMDModule.dll
+[303/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.VFXModule.dll
+[304/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/System.IO.Compression.dll
+[305/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll
+[313/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/UnityEngine.TLSModule.dll
+[345/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.NVIDIAModule-FeaturesChecked.txt
+[346/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/netstandard-FeaturesChecked.txt
+[347/359    0s] CopyFiles Builds/Win64/0.3.1/Scratch Game_Data/Managed/mscorlib.dll
+[348/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.ComponentModel.Composition-FeaturesChecked.txt
+[349/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Mono.Security-FeaturesChecked.txt
+[350/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Scratch.Runtime-FeaturesChecked.txt
+[351/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityConnectModule-FeaturesChecked.txt
+[352/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Core-FeaturesChecked.txt
+[353/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VideoModule-FeaturesChecked.txt
+[354/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Security-FeaturesChecked.txt
+[355/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Data-FeaturesChecked.txt
+[356/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System-FeaturesChecked.txt
+[357/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Xml-FeaturesChecked.txt
+[358/359    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/mscorlib-FeaturesChecked.txt
+*** Tundra requires additional run (4.13 seconds), 315 items updated, 359 evaluated
+*** Additional run caused by: timestamp change of Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Xml-FeaturesChecked.txt
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;C:/Program Files/Unity/Hub/Editor/6000.3.26f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Player4732b4d4.dag.json" "Library/Bee/Player4732b4d4-inputdata.json" "Library\Bee\buildprogram2.traceevents"
+WorkingDir: C:/Projects/unity-test-proj
+ExitCode: 4 Duration: 4s160ms
+ExitCode: 0 Duration: 0s302ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player4732b4d4.dag" --dagfilejson="Library\Bee\Player4732b4d4.dag.json" --profile="Library/Bee/backend4.traceevents" Player
+WorkingDir: C:/Projects/unity-test-proj
+Finished compiling graph: 360 nodes, 926 flattened edges (926 ToBuild, 0 ToUse), maximum node priority 216
+*** Tundra build success (0.09 seconds), 0 items updated, 359 evaluated
+ExitCode: 0 Duration: 0s114ms
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+
+-------------------------------------------------------------------------------
+Build Report
+Uncompressed usage by category (Percentages based on user generated assets only):
+Textures               3.8 mb	 98.4% 
+Meshes                 0.0 kb	 0.0% 
+Animations             0.0 kb	 0.0% 
+Sounds                 0.0 kb	 0.0% 
+Shaders                55.1 kb	 1.4% 
+Other Assets           2.4 kb	 0.1% 
+Levels                 2.4 kb	 0.1% 
+File headers           1.2 kb	 0.0% 
+Total User Assets      3.9 mb	 100.0% 
+Complete build size    86.0 mb
+Used Assets and files from the Resources folder, sorted by uncompressed size:
+ 2.7 mb	 3.1% Built-in Texture2D: Splash Screen Unity Logo
+ 682.8 kb	 0.8% Assets/Resources/Noise.png
+ 568.9 kb	 0.6% Resources/unity_builtin_extra
+ 0.4 kb	 0.0% Built-in Sprite: 
+ 0.2 kb	 0.0% Packages/com.unity.multiplayer.center/Common/IOnboardingSectionAnalyticsProvider.cs
+ 0.1 kb	 0.0% Packages/com.unity.multiplayer.center/Common/SelectedSolutionsData.cs
+ 0.1 kb	 0.0% Packages/com.unity.multiplayer.center/Common/IOnboardingSection.cs
+ 0.1 kb	 0.0% Packages/com.unity.multiplayer.center/Common/StyleConstants.cs
+ 0.1 kb	 0.0% Packages/com.unity.multiplayer.center/Common/AnswerData.cs
+ 0.1 kb	 0.0% Assets/Scripts/Calc.cs
+-------------------------------------------------------------------------------
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (0.8 MB). Loaded Objects now: 1130.
+Memory consumption went from 98.7 MB to 97.9 MB.
+Total: 7.281600 ms (FindLiveObjects: 0.123700 ms CreateObjectMapping: 0.012500 ms MarkObjects: 6.669700 ms  DeleteObjects: 0.474000 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.466 ms
+	Integration:            5.644 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   6.119 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 1123.
+Memory consumption went from 97.4 MB to 97.4 MB.
+Total: 8.065300 ms (FindLiveObjects: 0.061400 ms CreateObjectMapping: 0.006500 ms MarkObjects: 7.986900 ms  DeleteObjects: 0.008500 ms)
+
+Total cache size 267253041
+Total cache size after purge 267253041, took 00:00:00.2617452
+[ViceBuild] phase: Writing report
+[ViceBuild] result: Succeeded size: 90182734 errors: 0
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-dev-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-dev channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+abort_threads: Failed aborting id: 000000000000D1DC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000E830, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000D1DC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000E830, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3716
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown

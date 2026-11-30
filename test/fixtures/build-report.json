@@ -1,0 +1,61 @@
+{
+  "schema": "vice-unity-build-report/1",
+  "helperVersion": "0.1.0",
+  "unityVersion": "6000.3.26f1",
+  "productName": "Scratch Game",
+  "companyName": "DefaultCompany",
+  "version": "0.3.1",
+  "viceTarget": "Win64",
+  "buildTarget": "StandaloneWindows64",
+  "buildProfile": "",
+  "development": false,
+  "outputDir": "C:\\Projects\\unity-test-proj\\Builds\\Win64\\0.3.1",
+  "outputPath": "C:\\Projects\\unity-test-proj\\Builds\\Win64\\0.3.1\\Scratch Game.exe",
+  "scenes": ["Assets/Scenes/Main.unity"],
+  "summary": {
+    "result": "Succeeded",
+    "platform": "StandaloneWindows64",
+    "totalSize": 90182734,
+    "totalTimeSec": 25.968,
+    "totalErrors": 0,
+    "totalWarnings": 0,
+    "buildStartedAt": "2026-11-30T12:03:19.8164605Z",
+    "buildEndedAt": "2026-11-30T12:03:45.7840836Z",
+    "packedAssetsSize": 4079786
+  },
+  "sizeByType": [
+    { "type": "Texture2D", "size": 3495616 },
+    { "type": "Cubemap", "size": 524520 },
+    { "type": "Shader", "size": 56380 },
+    { "type": "Material", "size": 1636 },
+    { "type": "MonoScript", "size": 792 },
+    { "type": "PreloadData", "size": 422 },
+    { "type": "Sprite", "size": 420 }
+  ],
+  "sizeByFile": [
+    { "file": "globalgamemanagers.assets.resS", "size": 2796240 },
+    { "file": "resources.assets.resS", "size": 699064 },
+    { "file": "sharedassets0.assets.resS", "size": 524280 },
+    { "file": "sharedassets0.assets", "size": 58001 },
+    { "file": "globalgamemanagers.assets", "size": 2057 },
+    { "file": "resources.assets", "size": 144 }
+  ],
+  "topAssets": [
+    { "path": "Built-in Texture2D: Splash Screen Unity Logo", "type": "Texture2D", "size": 2796408 },
+    { "path": "Assets/Resources/Noise.png", "type": "Texture2D", "size": 699208 },
+    { "path": "Resources/unity_builtin_extra", "type": "Cubemap", "size": 524520 },
+    { "path": "Resources/unity_builtin_extra", "type": "Shader", "size": 56380 },
+    { "path": "Resources/unity_builtin_extra", "type": "Material", "size": 1636 },
+    { "path": "(built-in / generated)", "type": "PreloadData", "size": 422 },
+    { "path": "Built-in Sprite: ", "type": "Sprite", "size": 420 },
+    { "path": "Packages/com.unity.multiplayer.center/Common/IOnboardingSectionAnalyticsProvider.cs", "type": "MonoScript", "size": 184 },
+    { "path": "Packages/com.unity.multiplayer.center/Common/SelectedSolutionsData.cs", "type": "MonoScript", "size": 148 },
+    { "path": "Packages/com.unity.multiplayer.center/Common/IOnboardingSection.cs", "type": "MonoScript", "size": 140 },
+    { "path": "Packages/com.unity.multiplayer.center/Common/StyleConstants.cs", "type": "MonoScript", "size": 136 },
+    { "path": "Packages/com.unity.multiplayer.center/Common/AnswerData.cs", "type": "MonoScript", "size": 124 },
+    { "path": "Assets/Scripts/Calc.cs", "type": "MonoScript", "size": 60 }
+  ],
+  "messages": [],
+  "writtenAt": "2026-11-30T15:03:45.9956656Z",
+  "helperSeconds": 26.183
+}
