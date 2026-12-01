@@ -151,7 +151,7 @@ test('lock detection: no lockfile, stale lockfile, locked (EBUSY / EPERM) - read
   assert.equal(D.lockState(root, mk('ENOENT')), 'closed');
 });
 
-test('Unity 6 build profiles are found under Assets/ with their platform', () => {
+test('Unity 6 build profiles are found under Assets/ with their platform', async () => {
   const root = tmp();
   fakeProject(root, '6000.3.26f1');
   const header = (name, bt) =>
@@ -168,6 +168,7 @@ test('Unity 6 build profiles are found under Assets/ with their platform', () =>
       ['Assets/Settings/Build Profiles/RELEASE.asset', 'RELEASE', 'Win64'],
     ]
   );
+  assert.deepEqual(await D.findBuildProfilesAsync(root), profs, 'the background scan finds the same profiles');
 });
 
 test('version comparison and exe parsing', () => {

@@ -779,3 +779,36 @@ table.grid td.path {
     display: none;
   }
 }
+
+/* Loading placeholders (project picked, details on the way) */
+.skel {
+  display: inline-block;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, rgba(127, 127, 127, 0.12), rgba(127, 127, 127, 0.24), rgba(127, 127, 127, 0.12));
+  background-size: 200% 100%;
+  animation: skel 1.3s ease-in-out infinite;
+}
+.badges .skel {
+  height: 16px;
+  border-radius: 99px;
+}
+.skel-block {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(127, 127, 127, 0.18);
+}
+.skel-block .skel {
+  display: block;
+}
+@keyframes skel {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skel { animation: none; }
+}

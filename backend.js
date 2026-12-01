@@ -109,6 +109,46 @@ function resolveProject(ref) {
   return list.find((p) => p.title.toLowerCase() === lc) || list.find((p) => path.basename(p.path).toLowerCase() === lc) || null;
 }
 
+// Build profiles: scanning Assets/ for them is the slow part of opening a project (seconds on a
+// cold disk), so it runs in the background. details() answers at once with the last known list
+// and the UI gets 'profiles' when a fresh scan differs.
+const PROFILE_TTL_MS = 60 * 1000;
+const profileCache = new Map(); // pathKey -> { at, list }
+const profileScans = new Map(); // pathKey -> Promise<list>
+
+function wantsProfiles(sum) {
+  return sum.exists && /^6\d{3}\./.test(sum.editorVersion);
+}
+
+function scanProfiles(projectPath) {
+  const k = D.pathKey(projectPath);
+  if (profileScans.has(k)) return profileScans.get(k);
+  const prev = profileCache.get(k);
+  const run = D.findBuildProfilesAsync(projectPath)
+    .catch(() => [])
+    .then((list) => {
+      profileCache.set(k, { at: Date.now(), list });
+      if (!prev || JSON.stringify(prev.list) !== JSON.stringify(list)) {
+        try {
+          vice.ui.send('profiles', { path: projectPath, profiles: list });
+        } catch {
+          /* UI not open */
+        }
+      }
+      return list;
+    })
+    .finally(() => profileScans.delete(k));
+  profileScans.set(k, run);
+  return run;
+}
+
+/** Cached list right away (maybe stale or empty); starts a background rescan when it is old. */
+function cachedProfiles(projectPath) {
+  const hit = profileCache.get(D.pathKey(projectPath));
+  if (!hit || Date.now() - hit.at > PROFILE_TTL_MS) scanProfiles(projectPath);
+  return { list: hit ? hit.list : [], pending: !hit };
+}
+
 function details(projectPath) {
   const p = resolveProject(projectPath);
   if (!p) throw new Error('Unknown project: ' + projectPath);
@@ -118,7 +158,8 @@ function details(projectPath) {
   const player = D.readPlayerSettings(p.path);
   const editor = D.findEditor(editors, sum.editorVersion, prefs.editorExe);
   const platforms = editor ? editor.platforms : [];
-  const profiles = sum.exists && /^6\d{3}\./.test(sum.editorVersion) ? D.findBuildProfiles(p.path) : [];
+  const prof = wantsProfiles(sum) ? cachedProfiles(p.path) : { list: [], pending: false };
+  const profiles = prof.list;
   const target = prefs.target && platforms.includes(prefs.target) ? prefs.target : platforms.includes('Win64') ? 'Win64' : platforms[0] || 'Win64';
   const version = player.bundleVersion || '0.1.0';
   const running = jobs.runningFor(p.path);
@@ -129,12 +170,14 @@ function details(projectPath) {
     platforms,
     allTargets: D.TARGET_IDS.map((id) => ({ id, label: D.TARGETS[id].label, available: platforms.includes(id) })),
     profiles,
+    profilesPending: prof.pending,
     helper: sum.exists ? helper.status(p.path) : { installed: false },
     helperBundledVersion: helper.bundledVersion(),
     prefs,
     defaults: {
       target,
-      profile: prefs.profile && profiles.some((x) => x.path === prefs.profile) ? prefs.profile : '',
+      // while the first scan runs, keep the saved profile; the UI drops it if the scan doesn't find it
+      profile: prefs.profile && (prof.pending || profiles.some((x) => x.path === prefs.profile)) ? prefs.profile : '',
       version,
       development: !!prefs.development,
       outputTemplate: prefs.outputTemplate || 'Builds/{target}/{version}',
@@ -536,6 +579,12 @@ const api = {
     return true;
   },
   details: (p) => details(p),
+  /** Fresh build profile scan (awaits it). */
+  async profiles(p) {
+    const proj = resolveProject(p);
+    if (!proj) throw new Error('Unknown project: ' + p);
+    return scanProfiles(proj.path);
+  },
   setPrefs: (p, patch) => {
     const allowed = {};
     for (const k of ['target', 'profile', 'outputTemplate', 'development', 'editorExe']) if (patch && k in patch) allowed[k] = patch[k];

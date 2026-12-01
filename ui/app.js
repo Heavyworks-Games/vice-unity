@@ -148,17 +148,42 @@ const S = {
   assetFilter: '',
 };
 
+// The last project list, so the sidebar paints instantly on the next open (the backend's answer
+// replaces it a moment later). Per-viewer convenience only; every access is guarded.
+const LAST_KEY = 'vice-unity:last-state';
+function saveLast() {
+  try {
+    const st = S.state;
+    localStorage.setItem(
+      LAST_KEY,
+      JSON.stringify({ projects: st.projects, editors: st.editors.map((e) => ({ version: e.version })), hubFound: st.hubFound, selected: S.selected })
+    );
+  } catch {
+    /* storage unavailable */
+  }
+}
+function readLast() {
+  try {
+    const v = JSON.parse(localStorage.getItem(LAST_KEY) || 'null');
+    return v && Array.isArray(v.projects) && Array.isArray(v.editors) ? v : null;
+  } catch {
+    return null;
+  }
+}
+
 function selectedProject() {
   return S.state && S.state.projects.find((p) => p.path === S.selected);
 }
 
 async function loadState(fresh) {
   S.state = await api(fresh ? 'refresh' : 'state');
+  S.cached = false;
   for (const j of S.state.running) S.jobs.set(j.id, j);
   if (!S.selected || !S.state.projects.some((p) => p.path === S.selected)) {
     const first = S.state.projects.find((p) => p.exists);
     S.selected = first ? first.path : null;
   }
+  saveLast();
   renderSidebar();
   if (S.state.focusJob) await openJob(S.state.focusJob);
   else await loadDetails();
@@ -171,7 +196,18 @@ async function loadDetails() {
     return;
   }
   const path = S.selected;
-  const [d, hist] = await Promise.all([api('details', path), api('history', path)]);
+  if (!S.details || S.details.path !== path) {
+    // show the project's name and a placeholder right away instead of the previous project
+    S.details = null;
+    S.loadingDetails = path;
+    renderMain();
+  }
+  let d, hist;
+  try {
+    [d, hist] = await Promise.all([api('details', path), api('history', path)]);
+  } finally {
+    if (S.loadingDetails === path) S.loadingDetails = null;
+  }
   if (S.selected !== path) return;
   S.details = d;
   S.history = hist;
@@ -218,8 +254,9 @@ function renderSidebar() {
             S.selected = p.path;
             S.view = null;
             S.editorLog = null;
+            if (!S.cached) saveLast();
             renderSidebar();
-            loadDetails();
+            loadDetails().catch(() => {});
           },
         },
         h('span', { class: `dot ${dotCls}` }),
@@ -239,6 +276,18 @@ function renderMain() {
   const scroll = main.scrollTop;
   main.innerHTML = '';
   const d = S.details;
+  if (!d && S.loadingDetails) {
+    const p = S.state && S.state.projects.find((x) => x.path === S.loadingDetails);
+    main.append(
+      h(
+        'div',
+        { class: 'proj-head loading' },
+        h('div', { class: 'head-info' }, h('h1', null, p ? p.name : ''), h('div', { class: 'path' }, S.loadingDetails), h('div', { class: 'badges' }, h('span', { class: 'skel', style: { width: '90px' } }), h('span', { class: 'skel', style: { width: '60px' } })))
+      ),
+      h('div', { class: 'skel-block' }, h('div', { class: 'skel', style: { width: '40%' } }), h('div', { class: 'skel', style: { width: '85%' } }), h('div', { class: 'skel', style: { width: '70%' } }), h('div', { class: 'skel', style: { width: '78%' } }))
+    );
+    return;
+  }
   if (!d) {
     main.append(h('div', { class: 'empty' }, h('div', { html: icon('cube'), style: { width: '40px', margin: '0 auto 10px', opacity: 0.6 } }), 'Select a project on the left, or add a project folder with +.'));
     return;
@@ -1188,6 +1237,23 @@ function init() {
     }
   });
   window.vice.on('focus-job', ({ id }) => openJob(id).catch(() => {}));
+  window.vice.on('profiles', ({ path, profiles }) => {
+    const d = S.details;
+    if (!d || d.path !== path) return;
+    d.profiles = profiles;
+    d.profilesPending = false;
+    if (S.form && S.form.path === path && S.form.profile && !profiles.some((x) => x.path === S.form.profile)) S.form.profile = '';
+    if (!S.view && S.tab === 'build') renderMain();
+  });
+  const last = readLast();
+  if (last) {
+    S.state = { projects: last.projects, editors: last.editors, hubFound: last.hubFound, running: [], settings: {}, features: {} };
+    S.cached = true;
+    S.selected = last.selected && last.projects.some((p) => p.path === last.selected) ? last.selected : null;
+    if (S.selected) S.loadingDetails = S.selected;
+    renderSidebar();
+    renderMain();
+  }
   loadState().catch(() => {});
 }
 
