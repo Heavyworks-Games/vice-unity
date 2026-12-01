@@ -10,7 +10,7 @@
  *  - `require('electron')`  — the Electron compatibility subset available to backends
  *  - `window.vice`          — the bridge Vice injects into every module tab (UI)
  *
- * Docs: https://github.com/OxygenButBeta/vice/blob/main/docs/modules.md
+ * Docs: https://github.com/Heavyworks-Games/vice/blob/main/docs/modules.md
  */
 
 declare namespace ViceModule {

@@ -1,6 +1,6 @@
 # Unity for Vice
 
-A [Vice Terminal](https://github.com/OxygenButBeta/vice) module that builds, tests and size-checks
+A [Vice Terminal](https://github.com/Heavyworks-Games/vice) module that builds, tests and size-checks
 your Unity projects in the background — without opening the Editor.
 
 - **Projects & editors** — your Unity Hub projects (plus any folder you add), each with its Unity
@@ -101,7 +101,7 @@ it opens SteamPipe Uploader and puts the build folder on the clipboard.
 
 ## AI tool (Agent Tools)
 
-With [Agent Tools](https://github.com/OxygenButBeta/vice-agent-tools) installed, agents get one
+With [Agent Tools](https://github.com/Heavyworks-Games/vice-agent-tools) installed, agents get one
 tool:
 
 | Tool | Arguments | Result |

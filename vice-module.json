@@ -5,7 +5,7 @@
   "description": "Build, test and size-check Unity projects from Vice — background builds, build reports, test runs, and one-click upload to Steam.",
   "author": "OxygenButBeta",
   "icon": "icon.svg",
-  "repository": "https://github.com/OxygenButBeta/vice-unity",
+  "repository": "https://github.com/Heavyworks-Games/vice-unity",
   "backend": "backend.js",
   "ui": {
     "entry": "ui/index.html",

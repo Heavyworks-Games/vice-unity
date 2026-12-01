@@ -1,6 +1,6 @@
 # Vice Build Helper (com.vice.build)
 
-Added to this project by the **Unity** module of [Vice Terminal](https://github.com/OxygenButBeta/vice-unity)
+Added to this project by the **Unity** module of [Vice Terminal](https://github.com/Heavyworks-Games/vice-unity)
 when you started your first build from Vice. It is an *embedded package* (Unity loads every folder in
 `Packages/` that has a `package.json`; `manifest.json` is not changed).
 
