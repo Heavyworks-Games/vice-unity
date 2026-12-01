@@ -138,8 +138,20 @@ test('state + details from the fake Hub', async () => {
   assert.deepEqual(d.allTargets.filter((t) => t.available).map((t) => t.id), ['Win64']);
 });
 
-test('the agent tool refuses until the user has accepted the build helper', async () => {
-  await assert.rejects(exportsMap['tool:build']({ from: 'agent-tools' }, { project: 'Space Game' }, {}), /build helper is not installed/);
+const answerConsent = async (answer) => {
+  const card = await waitFor(() => Array.from(cards.values()).find((c) => c.id.startsWith('consent-') && c.question));
+  for (const cb of viceListeners['activity-action'] || []) cb({ cardId: card.id, questionId: card.question.id, answer });
+  return card;
+};
+
+test('the agent tool asks for the build helper on an activity card; "Cancel" refuses without writing', async () => {
+  const p = exportsMap['tool:build']({ from: 'agent-tools' }, { project: 'Space Game' }, { sessionId: 'sess-0' });
+  const card = await answerConsent('Cancel');
+  assert.equal(card.sessionId, 'sess-0', 'consent card sits next to the agent');
+  assert.match(card.question.text, /Packages\/com\.vice\.build/);
+  await assert.rejects(p, /declined adding the Vice build helper/);
+  assert.equal(cards.has(card.id), false, 'consent card closed');
+  assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build')), false, 'nothing written');
   await assert.rejects(exportsMap['tool:build']({ from: 'agent-tools' }, { project: 'Nope' }, {}), /Unknown Unity project "Nope"\. Known projects: Space Game/);
 });
 
@@ -162,8 +174,7 @@ test('UI build: helper consent, live job, card, notification, history, report, S
   assert.deepEqual(card.actions.map((a) => a.id), ['cancel', 'log']);
   assert.equal(card.autoCollapseMs, 20000);
 
-  await waitFor(() => notifications.length);
-  const n = notifications[0];
+  const n = await waitFor(() => notifications.find((x) => x.title.startsWith('Unity build ')));
   assert.equal(n.title, 'Unity build succeeded');
   assert.match(n.body, /Space Game · Windows 0\.8\.0 \(dev\)/);
   assert.deepEqual(n.opts, { webhook: false });
@@ -234,6 +245,15 @@ test('tests from the UI, Editor.log errors, open file validation, settings', asy
   assert.equal('bogus' in s, false);
   await call('removeHelper', project);
   assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build')), false);
+});
+
+test('agent tool: approving the helper on the card installs it and builds', async () => {
+  fakeMode = 'build-ok';
+  const p = exportsMap['tool:build']({ from: 'agent-tools' }, { project: 'Space Game' }, { sessionId: 'sess-2' });
+  await answerConsent('Add and build');
+  const res = await p;
+  assert.equal(res.result, 'succeeded');
+  assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build', 'Editor', 'ViceBuild.cs')), true);
 });
 
 test.after(() => {

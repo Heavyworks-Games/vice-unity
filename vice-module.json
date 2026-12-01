@@ -1,7 +1,7 @@
 {
   "id": "unity",
   "name": "Unity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build, test and size-check Unity projects from Vice — background builds, build reports, test runs, and one-click upload to Steam.",
   "author": "OxygenButBeta",
   "icon": "icon.svg",
@@ -14,8 +14,15 @@
   "titlebar": {
     "title": "Unity builds"
   },
-  "permissions": ["filesystem", "shell", "notifications"],
-  "uses": ["steampipe-uploader", "agent-tools"],
+  "permissions": [
+    "filesystem",
+    "shell",
+    "notifications"
+  ],
+  "uses": [
+    "steampipe-uploader",
+    "agent-tools"
+  ],
   "engines": {
     "vice": ">=0.1.0"
   }

@@ -110,8 +110,10 @@ tool:
 
 - It waits for the build (up to 30 minutes) and shows progress on an activity card anchored to the
   agent's terminal pane. **Stop** on Agent Tools' card cancels the build (`tool:$cancel`).
-- **Human first:** the tool never installs the build helper. If it's missing, the agent is told to
-  ask you to run one build from the Unity tab (where you confirm the helper).
+- **You approve the helper:** if the project doesn't have the build helper yet, the tool asks you
+  on a Unity activity card next to the agent's terminal ("Add and build" / "Cancel"). Nothing is
+  written to the project until you click "Add and build". If you don't answer within ~90 s the
+  agent is told to wait for you and call the tool again; a later "Add and build" still installs it.
 - The spec carries a relevance hint for a future Agent Tools feature —
   `"when": { "files": ["ProjectSettings/ProjectVersion.txt"] }` (only offer the tool in sessions
   whose folder is a Unity project). Agent Tools ignores unknown fields today.

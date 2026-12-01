@@ -351,7 +351,13 @@ function updateCard(job) {
 }
 
 if (typeof vice.on === 'function') {
-  vice.on('activity-action', ({ cardId, actionId }) => {
+  vice.on('activity-action', ({ cardId, actionId, questionId, answer }) => {
+    if (consents.has(cardId)) {
+      const c = consents.get(cardId);
+      if (questionId) c.resolve(answer === CONSENT_YES);
+      else if (actionId === 'vice:dismiss') c.resolve(false);
+      return;
+    }
     const jobId = cardJobs.get(cardId);
     if (!jobId) return;
     if (actionId === 'vice:dismiss') {
@@ -605,6 +611,63 @@ ipcMain.handle('api', async (_event, method, ...args) => {
 
 // ------------------------------------------------------------------------------ Agent Tools (optional)
 
+const CONSENT_YES = 'Add and build';
+const CONSENT_NO = 'Cancel';
+/** Claude Code moves tool calls that run > 120 s to the background; ask well within that. */
+const CONSENT_WAIT_MS = Number(process.env.VICE_UNITY_CONSENT_WAIT_MS) || 90 * 1000;
+const consents = new Map(); // cardId -> { promise, resolve, projectPath }
+
+/**
+ * Ask the user, on an activity card next to the agent, whether the build helper may be added to
+ * the project. Resolves true (installed) / false (declined) / null (no answer yet - the card stays
+ * open; a later "yes" still installs it so the agent's retry works).
+ */
+function askHelperConsent(p, sessionId) {
+  if (!activityAvailable()) return Promise.resolve(null);
+  const id = 'consent-' + Buffer.from(p.path.toLowerCase()).toString('base64url').slice(-40);
+  let entry = consents.get(id);
+  if (!entry) {
+    let resolve;
+    const promise = new Promise((r) => (resolve = r));
+    entry = { promise, resolve: null, projectPath: p.path };
+    entry.resolve = (yes) => {
+      if (!consents.has(id)) return;
+      consents.delete(id);
+      let installed = false;
+      if (yes) {
+        try {
+          helper.install(p.path);
+          installed = true;
+        } catch (err) {
+          vice.log('helper install failed:', err && err.message);
+        }
+      }
+      safeActivity(() => vice.activity.close(id));
+      resolve(yes ? installed : false);
+    };
+    consents.set(id, entry);
+    safeActivity(() =>
+      vice.activity.show({
+        id,
+        ...(sessionId ? { sessionId } : {}),
+        title: 'Unity',
+        subtitle: `${p.title} · build helper`,
+        iconModuleId: vice.moduleId,
+        status: 'waiting',
+        question: {
+          id: 'helper',
+          text:
+            `An agent wants to build "${p.title}". Vice needs its small build helper in the project first: ` +
+            `Packages/${helper.PACKAGE_NAME} (${helper.FILES.length} editor-only files; remove it any time from the Unity tab).`,
+          options: [CONSENT_YES, CONSENT_NO],
+        },
+      })
+    );
+    vice.notify('Unity: approve the build helper', `An agent wants to build "${p.title}" - answer on the activity card.`);
+  }
+  return Promise.race([entry.promise, new Promise((r) => setTimeout(() => r(null), CONSENT_WAIT_MS).unref?.())]);
+}
+
 const TOOLS = [
   {
     name: 'build',
@@ -638,10 +701,19 @@ vice.exports.handle('tool:build', async (_ctx, args = {}, meta = {}) => {
     throw new Error(`Unknown Unity project "${args.project}". Known projects: ${names.join(', ') || '(none)'}.`);
   }
   if (!helper.status(p.path).installed) {
-    throw new Error(
-      `The Vice build helper is not installed in "${p.title}". Ask the user to start one build from the Unity tab in Vice ` +
-        '(it asks before adding Packages/com.vice.build to the project).'
-    );
+    const ok = await askHelperConsent(p, meta.sessionId || null);
+    if (ok === false) {
+      throw new Error(`The user declined adding the Vice build helper to "${p.title}", so it can't be built from here. Don't retry unless the user asks.`);
+    }
+    if (ok === null) {
+      throw new Error(
+        activityAvailable()
+          ? `Waiting for the user to approve adding the Vice build helper to "${p.title}" (question on the Unity activity card in Vice, ` +
+              'next to your terminal). Tell the user, then call this tool again once they have answered.'
+          : `The Vice build helper is not installed in "${p.title}". Ask the user to start one build from the Unity tab in Vice ` +
+              '(it asks before adding Packages/com.vice.build to the project).'
+      );
+    }
   }
   let target = args.target;
   if (!target) {
