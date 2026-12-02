@@ -118,6 +118,28 @@ tool:
   `"when": { "files": ["ProjectSettings/ProjectVersion.txt"] }` (only offer the tool in sessions
   whose folder is a Unity project). Agent Tools ignores unknown fields today.
 
+## For other modules
+
+Other Vice modules (for example **Build Pipeline**) can build and test through
+`vice.modules.call('unity', <export>, [args])`. The caller must list `"unity"` in `uses` (or
+`requires`) of its `vice-module.json`; others are refused with code `NOT_ALLOWED`. Jobs started this
+way show the module's name in the history ("By" column) and get the usual activity card.
+
+| Export | Arguments | Result |
+| --- | --- | --- |
+| `projects` | — | `[{ title, path, exists, editorVersion, editorInstalled, platforms, helperInstalled, running, defaults: { target, version, development, outputTemplate } }]` |
+| `build` | `{ project, target?, version?, development?, outputDir?, wait? = true, askConsent? = true, sessionId? }` | the job: `{ jobId, status, message, version, target, durationSec, size, outputDir, outputPath, logFile, errorCount, errors, ... }` — finished with `wait` (up to ~29.5 min, then still `running`), right after the start with `wait: false` |
+| `test` | `{ project, platform?: "EditMode" \| "PlayMode", wait? = true }` | the job, with `tests: { total, passed, failed, ... }` when finished |
+| `job` | `{ jobId, logLines? = 30 (max 200) }` | the job (running or finished) and `logTail` (last log lines) — poll it while a build runs |
+| `cancel` | `{ jobId }` | `{ cancelled }` — only jobs the calling module started |
+
+`project` is the Unity Hub name or the project folder; `outputDir` must be an absolute local folder
+(e.g. a SteamPipe depot folder). **The build helper is never added silently:** if a project doesn't
+have it yet, `build` asks you on a Unity activity card ("<module> wants to build ...") and rejects
+with code `HELPER_DECLINED` (you said no) or `NEEDS_HELPER` (no answer within ~90 s, or
+`askConsent: false`). Other errors: `UNKNOWN_PROJECT`, `UNKNOWN_JOB`, `BAD_ARGS`, and the usual
+messages (editor missing, another job running in the project, ...).
+
 ## Settings
 
 Per project (Settings tab): editor override, build helper status (install / remove), hide from the

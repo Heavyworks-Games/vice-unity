@@ -1,7 +1,7 @@
 {
   "id": "unity",
   "name": "Unity",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Build, test and size-check Unity projects from Vice — background builds, build reports, test runs, and one-click upload to Steam.",
   "author": "OxygenButBeta",
   "icon": "icon.svg",

@@ -778,7 +778,7 @@ function renderHistory(root, d) {
           h('td', null, statusBadge(j), j.errorCount ? h('span', { class: 'muted' }, ` ${j.errorCount} err`) : null),
           h('td', { class: 'num' }, fmtDur(j.durationSec)),
           h('td', { class: 'num' }, j.kind === 'test' ? (j.tests ? `${j.tests.passed}/${j.tests.total}` : '—') : j.size ? fmtBytes(j.size) : '—'),
-          h('td', { class: 'muted' }, j.origin === 'agent' ? 'Agent' : 'You')
+          h('td', { class: 'muted' }, j.origin === 'agent' ? 'Agent' : j.origin === 'module' ? j.by || 'Module' : 'You')
         )
       )
     )

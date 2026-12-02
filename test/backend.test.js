@@ -77,7 +77,10 @@ const vice = {
       return { registered: ['unity_build'], rejected: [] };
     },
     open: async (id) => opened.push(['module', id]),
-    list: () => [],
+    list: () => [
+      { id: 'build-pipeline', name: 'Build Pipeline', uses: ['unity'], requires: [] },
+      { id: 'stranger', name: 'Stranger', uses: [], requires: [] },
+    ],
   },
   on: (ev, cb) => ((viceListeners[ev] = viceListeners[ev] || []).push(cb), () => {}),
   log: () => {},
@@ -254,6 +257,58 @@ test('agent tool: approving the helper on the card installs it and builds', asyn
   const res = await p;
   assert.equal(res.result, 'succeeded');
   assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build', 'Editor', 'ViceBuild.cs')), true);
+});
+
+test('exports for other modules: projects, build (wait / no wait), job polling, cancel, test runs', async () => {
+  const from = { from: 'build-pipeline' };
+  assert.throws(() => exportsMap.projects({ from: 'stranger' }), (e) => e.code === 'NOT_ALLOWED' && /must list "unity"/.test(e.message));
+  const list = exportsMap.projects(from, {});
+  assert.deepEqual(list.map((p) => [p.title, p.helperInstalled, p.defaults.target, p.defaults.version]), [['Space Game', true, 'Win64', '0.7.0']]);
+
+  fakeMode = 'build-ok';
+  const out = path.join(root, 'out', 'steam-depot');
+  const res = await exportsMap.build(from, { project: 'Space Game', version: '1.0.0', outputDir: out });
+  assert.equal(res.status, 'succeeded');
+  assert.equal(res.version, '1.0.0');
+  assert.equal(res.outputDir, out);
+  assert.equal(res.errorCount, 0);
+  const hist = await call('history', project);
+  assert.equal(hist[0].origin, 'module');
+  assert.equal(hist[0].by, 'Build Pipeline');
+  await assert.rejects(exportsMap.build(from, { project: 'Space Game', outputDir: 'relative/dir' }), (e) => e.code === 'BAD_ARGS');
+  await assert.rejects(exportsMap.build(from, { project: 'Nope' }), (e) => e.code === 'UNKNOWN_PROJECT');
+  await assert.rejects(exportsMap.build({ from: 'stranger' }, { project: 'Space Game' }), (e) => e.code === 'NOT_ALLOWED');
+
+  // no wait: poll `job`, cancel (only by the starter)
+  fakeMode = 'hang';
+  const started = await exportsMap.build(from, { project: 'Space Game', wait: false });
+  assert.equal(started.status, 'running');
+  await new Promise((r) => setTimeout(r, 300));
+  const polled = exportsMap.job(from, { jobId: started.jobId, logLines: 5 });
+  assert.equal(polled.status, 'running');
+  assert.ok(Array.isArray(polled.logTail));
+  assert.throws(() => exportsMap.cancel({ from: 'stranger' }, { jobId: started.jobId }), (e) => e.code === 'NOT_ALLOWED');
+  assert.deepEqual(exportsMap.cancel(from, { jobId: started.jobId }), { cancelled: true });
+  await waitFor(() => exportsMap.job(from, { jobId: started.jobId }).status === 'cancelled');
+  assert.throws(() => exportsMap.job(from, { jobId: 'nope' }), (e) => e.code === 'UNKNOWN_JOB');
+
+  fakeMode = 'tests';
+  const t = await exportsMap.test(from, { project: 'Space Game', platform: 'EditMode' });
+  assert.equal(t.kind, 'test');
+  assert.equal(t.status, 'failed');
+  assert.equal(t.tests.failed, 1);
+});
+
+test('exports: without the build helper `build` asks on a card; askConsent:false rejects with NEEDS_HELPER', async () => {
+  await call('removeHelper', project);
+  const from = { from: 'build-pipeline' };
+  await assert.rejects(exportsMap.build(from, { project: 'Space Game', askConsent: false }), (e) => e.code === 'NEEDS_HELPER');
+  assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build')), false, 'nothing written');
+  const p = exportsMap.build(from, { project: 'Space Game' });
+  const card = await answerConsent('Cancel');
+  assert.match(card.question.text, /^Build Pipeline wants to build "Space Game"/);
+  await assert.rejects(p, (e) => e.code === 'HELPER_DECLINED');
+  assert.equal(fs.existsSync(path.join(project, 'Packages', 'com.vice.build')), false);
 });
 
 test.after(() => {

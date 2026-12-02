@@ -246,6 +246,7 @@ function startBuild(projectPath, opts = {}, origin = 'ui', sessionId = null) {
     nographics: opts.nographics != null ? !!opts.nographics : getSettings().nographics,
     origin,
     sessionId,
+    by: opts.by || null,
   });
   if (origin === 'ui') {
     const patch = { profile: profile || '', development: !!opts.development };
@@ -256,7 +257,7 @@ function startBuild(projectPath, opts = {}, origin = 'ui', sessionId = null) {
   return job;
 }
 
-function startTests(projectPath, platform, origin = 'ui', sessionId = null) {
+function startTests(projectPath, platform, origin = 'ui', sessionId = null, by = null) {
   const p = resolveProject(projectPath);
   if (!p) throw new Error('Unknown project: ' + projectPath);
   if (!D.isUnityProject(p.path)) throw new Error('Not a Unity project: ' + p.path);
@@ -269,6 +270,7 @@ function startTests(projectPath, platform, origin = 'ui', sessionId = null) {
     nographics: getSettings().nographics,
     origin,
     sessionId,
+    by,
   });
 }
 
@@ -671,7 +673,7 @@ const consents = new Map(); // cardId -> { promise, resolve, projectPath }
  * the project. Resolves true (installed) / false (declined) / null (no answer yet - the card stays
  * open; a later "yes" still installs it so the agent's retry works).
  */
-function askHelperConsent(p, sessionId) {
+function askHelperConsent(p, sessionId, who = 'An agent') {
   if (!activityAvailable()) return Promise.resolve(null);
   const id = 'consent-' + Buffer.from(p.path.toLowerCase()).toString('base64url').slice(-40);
   let entry = consents.get(id);
@@ -706,13 +708,13 @@ function askHelperConsent(p, sessionId) {
         question: {
           id: 'helper',
           text:
-            `An agent wants to build "${p.title}". Vice needs its small build helper in the project first: ` +
+            `${who} wants to build "${p.title}". Vice needs its small build helper in the project first: ` +
             `Packages/${helper.PACKAGE_NAME} (${helper.FILES.length} editor-only files; remove it any time from the Unity tab).`,
           options: [CONSENT_YES, CONSENT_NO],
         },
       })
     );
-    vice.notify('Unity: approve the build helper', `An agent wants to build "${p.title}" - answer on the activity card.`);
+    vice.notify('Unity: approve the build helper', `${who} wants to build "${p.title}" - answer on the activity card.`);
   }
   return Promise.race([entry.promise, new Promise((r) => setTimeout(() => r(null), CONSENT_WAIT_MS).unref?.())]);
 }
@@ -815,9 +817,185 @@ vice.on('modules-change', () => {
   vice.ui.send('features', features());
 });
 
+// ------------------------------------------------------------------------------ exports for other modules
+// vice.modules.call('unity', <name>, [args]) - e.g. Build Pipeline. The caller must list "unity" in
+// "uses" or "requires" of its vice-module.json. The build helper is never added silently: without it
+// `build` asks on an activity card (askConsent, default) or rejects with code NEEDS_HELPER.
+
+function moduleError(message, code) {
+  return Object.assign(new Error(message), { code });
+}
+
+function callerOf(from) {
+  let list = [];
+  try {
+    list = vice.modules.list() || [];
+  } catch {
+    list = [];
+  }
+  const m = list.find((x) => x && x.id === from);
+  if (!m || ![...(m.uses || []), ...(m.requires || [])].includes(vice.moduleId)) {
+    throw moduleError(`Module "${from}" must list "${vice.moduleId}" in "uses" or "requires" in its vice-module.json to call the Unity module.`, 'NOT_ALLOWED');
+  }
+  return m;
+}
+
+function readTail(file, maxLines) {
+  try {
+    const st = fs.statSync(file);
+    const len = Math.min(st.size, 64 * 1024);
+    const fd = fs.openSync(file, 'r');
+    try {
+      const buf = Buffer.alloc(len);
+      const n = fs.readSync(fd, buf, 0, len, st.size - len);
+      const lines = buf.toString('utf8', 0, n).split(/\r?\n/);
+      if (len < st.size) lines.shift(); // partial first line
+      while (lines.length && !lines[lines.length - 1]) lines.pop();
+      return lines.slice(-maxLines);
+    } finally {
+      fs.closeSync(fd);
+    }
+  } catch {
+    return [];
+  }
+}
+
+/** Compact job view for other modules. */
+function moduleJob(job) {
+  const errors = (job.compilerMessages || []).filter((m) => m.severity === 'error');
+  const out = {
+    jobId: job.id,
+    kind: job.kind,
+    status: job.status,
+    message: job.message || '',
+    project: job.projectName,
+    projectPath: job.projectPath,
+    target: job.target || null,
+    version: job.version || '',
+    development: !!job.development,
+    phase: job.phase || '',
+    detail: job.detail || '',
+    startedAt: job.startedAt,
+    endedAt: job.endedAt || null,
+    durationSec: job.durationSec,
+    size: job.size || 0,
+    sizeText: job.size ? formatBytes(job.size) : '',
+    outputDir: job.outputDir || null,
+    outputPath: job.outputPath || null,
+    logFile: job.logFile,
+    errorCount: errors.length,
+    errors: formatMessages(errors, 20),
+  };
+  if (job.tests) out.tests = job.tests;
+  return out;
+}
+
+const moduleJobs = new Map(); // jobId -> calling module id
+
+async function waitOrReturn(job, wait) {
+  if (!wait) return moduleJob(job);
+  const limit = 29.5 * 60 * 1000; // vice.modules.call allows up to 30 min
+  const done = await Promise.race([jobs.wait(job.id), new Promise((r) => setTimeout(() => r(null), limit).unref?.())]);
+  return moduleJob(done || jobs.get(job.id) || job);
+}
+
+const moduleApi = {
+  projects() {
+    const editors = getEditors();
+    return rawProjects().map((p) => {
+      const sum = D.projectSummary(p, editors);
+      const prefs = prefsFor(p.path);
+      const editor = sum.exists ? D.findEditor(editors, sum.editorVersion, prefs.editorExe) : null;
+      const platforms = editor ? editor.platforms : [];
+      const target = prefs.target && platforms.includes(prefs.target) ? prefs.target : platforms.includes('Win64') ? 'Win64' : platforms[0] || 'Win64';
+      const player = sum.exists ? D.readPlayerSettings(p.path) : {};
+      return {
+        title: p.title,
+        path: p.path,
+        exists: !!sum.exists,
+        editorVersion: sum.editorVersion || '',
+        editorInstalled: !!editor,
+        platforms,
+        helperInstalled: sum.exists ? helper.status(p.path).installed : false,
+        running: !!jobs.runningFor(p.path),
+        defaults: {
+          target,
+          version: player.bundleVersion || '',
+          development: !!prefs.development,
+          outputTemplate: prefs.outputTemplate || 'Builds/{target}/{version}',
+        },
+      };
+    });
+  },
+
+  /** { project, target?, version?, development?, outputDir?, wait? = true, askConsent? = true, sessionId? } */
+  async build(from, args = {}) {
+    const caller = callerOf(from);
+    const p = resolveProject(String(args.project || ''));
+    if (!p) throw moduleError(`Unknown Unity project "${args.project}". Known projects: ${rawProjects().map((x) => x.title).join(', ') || '(none)'}.`, 'UNKNOWN_PROJECT');
+    if (args.outputDir != null && args.outputDir !== '' && (typeof args.outputDir !== 'string' || !path.isAbsolute(args.outputDir) || /^\\\\/.test(args.outputDir))) {
+      throw moduleError('outputDir must be an absolute local folder.', 'BAD_ARGS');
+    }
+    if (D.isUnityProject(p.path) && !helper.status(p.path).installed) {
+      const ok = args.askConsent === false ? null : await askHelperConsent(p, args.sessionId || null, caller.name || from);
+      if (ok === false) throw moduleError(`The user declined adding the Vice build helper to "${p.title}".`, 'HELPER_DECLINED');
+      if (ok !== true) {
+        throw moduleError(
+          `"${p.title}" doesn't have the Vice build helper (Packages/${helper.PACKAGE_NAME}) yet. Approve it on the Unity activity card, or run one build from the Unity tab.`,
+          'NEEDS_HELPER'
+        );
+      }
+    }
+    const job = startBuild(
+      p.path,
+      { target: args.target, version: args.version, development: !!args.development, outputDir: args.outputDir || undefined, by: caller.name || from },
+      'module',
+      args.sessionId || null
+    );
+    if (job.needsHelper) throw moduleError('The Vice build helper is not installed.', 'NEEDS_HELPER');
+    moduleJobs.set(job.id, from);
+    return waitOrReturn(job, args.wait !== false);
+  },
+
+  /** { project, platform?: 'EditMode' | 'PlayMode', wait? = true } */
+  async test(from, args = {}) {
+    const caller = callerOf(from);
+    const p = resolveProject(String(args.project || ''));
+    if (!p) throw moduleError(`Unknown Unity project "${args.project}".`, 'UNKNOWN_PROJECT');
+    const job = startTests(p.path, args.platform, 'module', args.sessionId || null, caller.name || from);
+    moduleJobs.set(job.id, from);
+    return waitOrReturn(job, args.wait !== false);
+  },
+
+  /** { jobId, logLines? (<= 200) } -> the job (running or finished) and the last lines of its log. */
+  job(from, args = {}) {
+    callerOf(from);
+    const job = findJob(String(args.jobId || ''));
+    if (!job) throw moduleError('Unknown job: ' + args.jobId, 'UNKNOWN_JOB');
+    const n = Math.max(0, Math.min(200, Number(args.logLines) || 30));
+    return { ...moduleJob(job), logTail: n ? readTail(job.logFile, n) : [] };
+  },
+
+  /** { jobId } - only jobs the calling module started. */
+  cancel(from, args = {}) {
+    callerOf(from);
+    const id = String(args.jobId || '');
+    if (moduleJobs.get(id) !== from) throw moduleError('Only jobs your module started can be cancelled from here.', 'NOT_ALLOWED');
+    return { cancelled: !!jobs.cancel(id) };
+  },
+};
+
+for (const name of Object.keys(moduleApi)) {
+  vice.exports.handle(name, (ctx, args) => {
+    const from = ctx && ctx.from;
+    if (name === 'projects') callerOf(from);
+    return moduleApi[name](from, args && typeof args === 'object' ? args : {});
+  });
+}
+
 // ------------------------------------------------------------------------------ lifecycle
 
 const { app } = require('electron');
 app.on('before-quit', () => jobs.shutdown());
 
-module.exports = { api, TOOLS }; // for tests
+module.exports = { api, TOOLS, moduleApi }; // for tests
