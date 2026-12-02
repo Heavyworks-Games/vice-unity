@@ -1,6 +1,6 @@
 {
   "name": "vice-unity",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Unity build & test companion module for Vice Terminal.",
   "license": "MIT",

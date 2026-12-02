@@ -551,7 +551,7 @@ const api = {
       settings: publicSettings(),
       features: features(),
       focusJob: focus,
-      hubFound: fs.existsSync(path.join(D.hubDir(envPaths), 'projects-v1.json')),
+      hubFound: D.hubFound(D.hubDir(envPaths)),
     };
   },
   refresh() {

@@ -178,3 +178,38 @@ test('version comparison and exe parsing', () => {
   assert.equal(D.compareVersions('6000.3.26f1', '6000.3.26f1'), 0);
   assert.equal(D.versionFromExe('C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.26f1\\Editor\\Unity.exe'), '6000.3.26f1');
 });
+
+test('Unity Hub 3.x hub.db wins over the stale projects-v1.json; JSON is the fallback', (t) => {
+  let sqlite;
+  try {
+    sqlite = require('node:sqlite');
+  } catch {
+    t.skip('node:sqlite not available');
+    return;
+  }
+  const root = tmp();
+  const hub = path.join(root, 'UnityHub');
+  const pA = path.join(root, 'Projects', 'Alpha');
+  const pNew = path.join(root, 'Projects', 'Brand New');
+  write(path.join(hub, 'projects-v1.json'), JSON.stringify({ schema_version: 'v1', data: { [pA]: { title: 'Alpha (stale)', path: pA, version: '2022.3.1f1' } } }));
+  const db = new sqlite.DatabaseSync(path.join(hub, 'hub.db'));
+  db.exec('CREATE TABLE projects (path TEXT PRIMARY KEY, data TEXT NOT NULL, updated_at INTEGER NOT NULL)');
+  const ins = db.prepare('INSERT INTO projects VALUES (?, ?, ?)');
+  ins.run(pA, JSON.stringify({ title: 'Alpha', path: pA, version: '6000.3.26f1', isFavorite: true, lastModified: 1796000000000 }), 1);
+  ins.run(pNew, JSON.stringify({ title: 'Brand New', path: pNew, version: '6000.6.0f1' }), 2);
+  db.close();
+  const list = D.readHubProjects(hub);
+  assert.deepEqual(
+    list.map((p) => [p.title, p.hubVersion, p.favorite, p.source]).sort(),
+    [
+      ['Alpha', '6000.3.26f1', true, 'hub'],
+      ['Brand New', '6000.6.0f1', false, 'hub'],
+    ]
+  );
+  assert.equal(D.hubFound(hub), true);
+  // a corrupt hub.db falls back to the JSON list
+  fs.writeFileSync(path.join(hub, 'hub.db'), 'SQLite format 3\u0000garbage');
+  for (const f of ['hub.db-wal', 'hub.db-shm']) fs.rmSync(path.join(hub, f), { force: true });
+  assert.deepEqual(D.readHubProjects(hub).map((p) => p.title), ['Alpha (stale)']);
+  assert.equal(D.hubFound(path.join(root, 'none')), false);
+});
